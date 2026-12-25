@@ -519,7 +519,7 @@ flauti = {
   \twoVoices { c'''2_\pp( } { as''2~ } | % 186
   \twoVoices { bes''2 } { as''2 } | % 187
   \twoVoices { des'''2 } { g''2 } | % 188
-  \twoVoices { c'''8) \mid r \mid r4 } { as''8 s s4 } | % 189
+  \twoVoices { c'''8) r r4 } { as''8 r r4 } | % 189
   R2 | % 190
   R2 | % 191
   R2 | % 192
@@ -552,7 +552,7 @@ flauti = {
   es''8-. d''-. f''-. es''-. | % 216
   g''8-. r a''-. r | % 217
   R2\fermata | % 218
-  r4 r\fermata | % 219
+  r4 r8\fermata r | % 219
   R2 | % 220
   % p. 223 system 2
   R2 | % 221
@@ -578,11 +578,11 @@ flauti = {
   R2 | % 240
   R2 | % 241
   % p. 224 system 2
-  \twoVoices { \mid r8 d''16^"Imo"( bes') bes''8-. bes''-. } { R2 } | % 242
-  \twoVoices { \mid r8 es''16( bes') bes''8-. bes''-. } { R2 } | % 243
-  \twoVoices { \mid r8 f''16( bes') bes''8-. bes''-. } { R2 } | % 244
-  \twoVoices { \mid r8 ges''16( bes') bes''8-. bes''-. } { R2 } | % 245
-  \twoVoices { \mid r8 ges''16( es'') es'''8-. a''-. } { R2 } | % 246
+  \twoVoices { r8 d''16^"Imo"( bes') bes''8-. bes''-. } { R2 } | % 242
+  \twoVoices { r8 es''16( bes') bes''8-. bes''-. } { R2 } | % 243
+  \twoVoices { r8 f''16( bes') bes''8-. bes''-. } { R2 } | % 244
+  \twoVoices { r8 ges''16( bes') bes''8-. bes''-. } { R2 } | % 245
+  \twoVoices { r8 ges''16( es'') es'''8-. a''-. } { R2 } | % 246
   \twoVoices { bes''8 r bes''4_\f~ } { r4 bes''~ } | % 247
   \twoVoices { bes''4 es''' } { bes''4 es''' } | % 248
   \twoVoices { d'''4 bes''\fz~ } { d'''4 bes''~ } | % 249
@@ -594,10 +594,10 @@ flauti = {
   \twoVoices { r4 f''^\p^"Solo"~ } { R2 } | % 254
   \twoVoices { f''16( es'' g'' f''\< es'' f'' g'' as''\!) } { R2 } | % 255
   \twoVoices { bes''8-._\f g''-. es'''4~ } { R2 } | % 256
-  \twoVoices { es'''4\fermata \mid r } { r4\fermata s } | % 257
+  \twoVoices { es'''4\fermata r } { r4\fermata r } | % 257
   R2 | % 258
   R2 | % 259
-  R2\fermata | % 260
+  r4\fermata r | % 260
   R2\fermata | % 261
   R2 | % 262
   R2 | % 263
@@ -652,15 +652,15 @@ oboi = {
   \absent 2.*7 | % 35-41
   % p. 214 system 2
   << { R2. } { s2^"Oboi." s4 } >> | % 42
-  \twoVoices { \mid r4 \mid r8 bes''16_\p( a'') a''8 \mid r } { s4 s8 d''16( c'') c''8 s } | % 43
-  \twoVoices { \mid r4 \mid r8 f''16( d'') bes''8-. \mid r } { s4 s8 d''16( bes') f'8 s } | % 44
+  \twoVoices { r4 r8 bes''16_\p( a'') a''8 r } { r4 r8 d''16( c'') c''8 r } | % 43
+  \twoVoices { r4 r8 f''16( d'') bes''8-. r } { r4 r8 d''16( bes') f'8 r } | % 44
   \proof "regrouped" { R2. } | % 45
   \twoVoices { r4 r bes''16( a'' g'' f'') } { R2. } | % 46
   \twoVoices { f''8.( es''16) es''8-. r r4 } { R2. } | % 47
   % p. 214 system 3
   R2. | % 48
-  \twoVoices { \mid r4 \mid r8 bes''16( a'') a''8-. \mid r } { s4 s8 d''16( c'') c''8 s } | % 49
-  \twoVoices { \mid r4 \mid r8 f''16( d'') bes''8-. \mid r } { s4 s8 d''16( bes') f'8 s } | % 50
+  \twoVoices { r4 r8 bes''16( a'') a''8-. r } { r4 r8 d''16( c'') c''8 r } | % 49
+  \twoVoices { r4 r8 f''16( d'') bes''8-. r } { r4 r8 d''16( bes') f'8 r } | % 50
   R2. | % 51
   R2. | % 52
   R2. | % 53
@@ -684,14 +684,14 @@ oboi = {
   % p. 218 system 3
   \absent 2*8 | % 113-120
   % p. 219 system 1
-  \twoVoices { r4^"Ob." r8 bes'16( g') } { R2 } | % 121
+  \twoVoices { r4^"Ob." r8 bes'16^\f( g') } { R2 } | % 121
   \twoVoices { es''8-._\f bes'16( g') es''8-. bes'16( g') } { g''8 r g'' r } | % 122
-  \twoVoices { es''8-. bes'16( g') es''8 \mid r } { g''8 r g'' s } | % 123
+  \twoVoices { es''8-. bes'16( g') es''8 r } { g''8 r g'' r } | % 123
   R2 | % 124
   R2 | % 125
   R2 | % 126
   \twoVoices { r8_\f bes'16( g') es''8-. bes'16( g') } { g''8 r g'' r } | % 127
-  \twoVoices { es''8-. bes'16( g') es''8 \mid r } { g''8 r g'' s } | % 128
+  \twoVoices { es''8-. bes'16( g') es''8 r } { g''8 r g'' r } | % 128
   R2 | % 129
   % p. 219 system 2
   R2 | % 130
@@ -708,7 +708,7 @@ oboi = {
   R2 | % 141
   R2 | % 142
   % p. 220 system 1
-  \twoVoices { \mid r4 bes''_\f~ } { s4 bes'~ } | % 143
+  \twoVoices { r4 bes''_\f~ } { r4 bes'~ } | % 143
   \twoVoices { bes''4 ges''8 es'' } { bes'4 es''8 ges''! } | % 144
   \twoVoices { d''4 bes''~ } { f''4 bes'\fz~ } | % 145
   \twoVoices { bes''4 ges''8 es'' } { bes'4 es''8 ges''! } | % 146
@@ -732,7 +732,7 @@ oboi = {
   \twoVoices { g''2_\pp } { es''2( } | % 178
   \twoVoices { f''2 } { es''2) } | % 179
   \twoVoices { as''2 } { d''2 } | % 180
-  \twoVoices { g''8 \mid r \mid r4 } { es''8 s s4 } | % 181
+  \twoVoices { g''8 r r4 } { es''8 r r4 } | % 181
   R2 | % 182
   R2 | % 183
   % p. 221 system 2
@@ -774,22 +774,22 @@ oboi = {
   R2 | % 216
   R2 | % 217
   R2\fermata | % 218
-  R2\fermata | % 219
+  r4 r8\fermata r | % 219
   R2 | % 220
   % p. 223 system 2
   R2 | % 221
   R2 | % 222
   R2 | % 223
   R2 | % 224
-  \twoVoices { r4 r8 bes'16( g') } { R2 } | % 225
+  \twoVoices { r4 r8 bes'16^\f( g') } { R2 } | % 225
   \twoVoices { es''8-._\f bes'16( g') es''8-. bes'16( g') } { g''8 r g'' r } | % 226
-  \twoVoices { es''8-. bes'16( g') es''8 \mid r } { g''8 r g'' s } | % 227
+  \twoVoices { es''8-. bes'16( g') es''8 r } { g''8 r g'' r } | % 227
   R2 | % 228
   R2 | % 229
   R2 | % 230
   % p. 224 system 1
   \twoVoices { r8_\f bes'16( g') es''8-. bes'16( g') } { g''8 r g'' r } | % 231
-  \twoVoices { es''8-. bes'16( g') es''8 \mid r } { g''8 r g'' s } | % 232
+  \twoVoices { es''8-. bes'16( g') es''8 r } { g''8 r g'' r } | % 232
   R2 | % 233
   R2 | % 234
   R2 | % 235
@@ -805,7 +805,7 @@ oboi = {
   R2 | % 244
   R2 | % 245
   R2 | % 246
-  \twoVoices { \mid r4 bes''_\f~ } { s4 bes'~ } | % 247
+  \twoVoices { r4 bes''_\f~ } { r4 bes'~ } | % 247
   \twoVoices { bes''4 ges''8 es'' } { bes'4 es''8 ges''! } | % 248
   \twoVoices { d''4 bes''~ } { f''4 bes'\fz~ } | % 249
   \twoVoices { bes''4 ges''8 es'' } { bes'4 es''8 ges''! } | % 250
@@ -816,10 +816,10 @@ oboi = {
   \twoVoices { es''16( d'' f'' es'' d'' c'' bes' as') } { R2 } | % 254
   \proof "regrouped" { \twoVoices { g'4 r } { R2 } } | % 255
   \twoVoices { g''2_\f~ } { bes'2~ } | % 256
-  \twoVoices { g''4\fermata \mid r } { bes'4 s } | % 257
+  \twoVoices { g''4\fermata r } { bes'4 r } | % 257
   R2 | % 258
   R2 | % 259
-  R2\fermata | % 260
+  r4\fermata r | % 260
   R2\fermata | % 261
   R2 | % 262
   R2 | % 263
@@ -874,16 +874,16 @@ clarinetti = {
   R2. | % 18
   R2. | % 19
   R2. | % 20
-  \twoVoices { \mid r4 \mid r8 f''16_\p( e'') e''8-. \mid r } { s4 s8 a'16( g') g'8 s } | % 21
+  \twoVoices { r4 r8 f''16_\p( e'') e''8-. r } { r4 r8 a'16( g') g'8 r } | % 21
   % p. 213 system 2
-  \twoVoices { \mid r4 \mid r8 a''16( f'') c''8-. \mid r } { s4 s8 f' a' s } | % 22
+  \twoVoices { r4 r8 a''16( f'') c''8-. r } { r4 r8 f' a' r } | % 22
   R2. | % 23
   R2. | % 24
   R2. | % 25
   R2. | % 26
-  \twoVoices { \mid r4 \mid r8 f''16( e'') e''8-. \mid r } { s4 s8 a'16( g') g'8 s } | % 27
+  \twoVoices { r4 r8 f''16( e'') e''8-. r } { r4 r8 a'16( g') g'8 r } | % 27
   % p. 213 system 3
-  \twoVoices { \mid r4^"Clar." \mid r8 a''16( f'') c''8-. \mid r } { s4 s8 f' a' s } | % 28
+  \twoVoices { r4^"Clar." r8 a''16( f'') c''8-. r } { r4 r8 f' a' r } | % 28
   R2. | % 29
   r4 r8 <c'' a''>-._\f <c'' g''>-. <d'' f''>-. | % 30
   \twoVoices { e''4 r r } { e''4 s s } | % 31
@@ -901,17 +901,17 @@ clarinetti = {
   % p. 215 system 2
   << { R2. } { s2^"Clar." s4 } >> | % 59
   R2. | % 60
-  \twoVoices { \mid r4 \mid r d''16( c'' bes' a') } { s4 s bes'16\fz( a' g' f') } | % 61
-  \twoVoices { a'8.( g'16) g'8 \mid r \mid r4 } { f'8.( e'16) e'8 s s4 } | % 62
-  \twoVoices { \mid r4 \mid r e''8-._\p e''-. } { s4 s g'8 g' } | % 63
-  \twoVoices { e''8.( f''16) f''8 \mid r g''-. g''-. } { g'8.\fz( a'16) a'8 s c'' bes' } | % 64
+  \twoVoices { r4 r d''16( c'' bes' a') } { r4 r bes'16\fz( a' g' f') } | % 61
+  \twoVoices { a'8.( g'16) g'8 r r4 } { f'8.( e'16) e'8 r r4 } | % 62
+  \twoVoices { r4 r e''8-._\p e''-. } { r4 r g'8 g' } | % 63
+  \twoVoices { e''8.( f''16) f''8 r g''-. g''-. } { g'8.\fz( a'16) a'8 r c'' bes' } | % 64
   % p. 216 system 1
-  \twoVoices { g''8.( gis''16) a''8-. \mid r \mid r4 } { bes'4\fz a'8-. s s4 } | % 65
+  \twoVoices { g''8.( gis''16) a''8-. r r4 } { bes'4\fz a'8-. r r4 } | % 65
   R2. | % 66
   R2. | % 67
-  \twoVoices { \mid r4 r16 bes'( d'' f'' bes'' a'' g'' f'') } { s4 r d''16( c'' bes' a') } | % 68
+  \twoVoices { r4 r16 bes'( d'' f'' bes'' a'' g'' f'') } { r4 r d''16( c'' bes' a') } | % 68
   \twoVoices { f''8.( e''16) e''-. c''( e'' g'' c'''8 e'') } { a'8.( g'16) g'8-. r g'-. g'-. } | % 69
-  \twoVoices { e''8.( f''16) f''8 \mid r \mid r4 } { g'8.( a'16) a'8 s s4 } | % 70
+  \twoVoices { e''8.( f''16) f''8 r r4 } { g'8.( a'16) a'8 r r4 } | % 70
   % p. 216 system 2
   R2. | % 71
   \proof "regrouped" { R2 } | % 72
@@ -924,18 +924,18 @@ clarinetti = {
   R2 | % 79
   r8 <c'' a''>16_\p( <a' f''>) <c'' a''>8-. r | % 80
   % p. 217 system 1
-  \twoVoices { \mid r8 a''16( f'') a''8-. f''-. } { s8 c''16( a') c''8 c'' } | % 81
-  \twoVoices { e''8 \mid r \mid r bes'' } { bes'8 s s g'' } | % 82
-  \twoVoices { a''8 \mid r \mid r c''' } { f''8 s s es'' } | % 83
-  \twoVoices { bes''4 \mid r } { d''4 s } | % 84
+  \twoVoices { r8 a''16( f'') a''8-. f''-. } { r8 c''16( a') c''8 c'' } | % 81
+  \twoVoices { e''8 r r bes'' } { bes'8 r r g'' } | % 82
+  \twoVoices { a''8 r r c''' } { f''8 r r es'' } | % 83
+  \twoVoices { bes''4 r } { d''4 r } | % 84
   R2 | % 85
   R2 | % 86
   R2 | % 87
-  \twoVoices { \mid r8 f''16( d'') f''8-. \mid r } { s8 d''16( bes') d''8 s } | % 88
-  \twoVoices { \mid r8 f''16( d'') f''8-. bes''16( g'') } { s8 d''16( bes') d''8 d'' } | % 89
+  \twoVoices { r8 f''16( d'') f''8-. r } { r8 d''16( bes') d''8 r } | % 88
+  \twoVoices { r8 f''16( d'') f''8-. bes''16( g'') } { r8 d''16( bes') d''8 d'' } | % 89
   % p. 217 system 2
-  \twoVoices { fis''8 \mid r \mid r fis'' } { c''8 s s c'' } | % 90
-  \twoVoices { g''8 \mid r a'' \mid r } { bes'8 s c'' s } | % 91
+  \twoVoices { fis''8 r r fis'' } { c''8 r r c'' } | % 90
+  \twoVoices { g''8 r a'' r } { bes'8 r c'' r } | % 91
   \twoVoices { bes''8 d''( bes' g') } { bes'4 r } | % 92
   \twoVoices { f'4( e'8) f'-. } { R2 } | % 93
   \twoVoices { g'8-. a'-. bes'-. c''-. } { R2 } | % 94
@@ -950,7 +950,7 @@ clarinetti = {
   % p. 218 system 3
   \twoVoices { r4^"Clar." r8 b'16( d'') } { R2 } | % 113
   \twoVoices { f''16( e'' g'' f'') a''8-. r } { R2 } | % 114
-  r4\fermata r\fermata | % 115
+  r4\fermata r8\fermata r | % 115
   R2 | % 116
   R2 | % 117
   R2 | % 118
@@ -959,12 +959,12 @@ clarinetti = {
   % p. 219 system 1
   \twoVoices { r4 r8 c''16^\f( a') } { R2 } | % 121
   \twoVoices { f''8-._\f c''16( a') f''8-. c''16( a') } { a'8 r a' r } | % 122
-  \twoVoices { f''8-. c''16( a') f''8 \mid r } { a'8 r a' s } | % 123
+  \twoVoices { f''8-. c''16( a') f''8 r } { a'8 r a' r } | % 123
   R2 | % 124
   R2 | % 125
   R2 | % 126
   \twoVoices { r8_\f c''16( a') f''8-. c''16( a') } { a'8 r a' r } | % 127
-  \twoVoices { f''8-. c''16( a') f''8 \mid r } { a'8 r a' s } | % 128
+  \twoVoices { f''8-. c''16( a') f''8 r } { a'8 r a' r } | % 128
   R2 | % 129
   % p. 219 system 2
   R2 | % 130
@@ -991,7 +991,7 @@ clarinetti = {
   \twoVoices { g''8 r r c'' } { R2 } | % 150
   \twoVoices { a''2~ } { R2 } | % 151
   \proof "regrouped" { \twoVoices { a''2~ } { R2 } } | % 152
-  \twoVoices { a''4\fermata \mid r } { r4\fermata s } | % 153
+  \twoVoices { a''4\fermata r } { r4\fermata r } | % 153
   % p. 220 system 2
   \absent 2*10 | % 154-163
   % p. 220 system 3
@@ -1001,25 +1001,25 @@ clarinetti = {
   \twoVoices { f'4 f'8-. f'-. } { a4 a8 a } | % 174
   \twoVoices { \appoggiatura a'8 g'4 g'-. } { c'4 c' } | % 175
   \twoVoices { c''4 g'8-. bes'-. } { e'4 e'8 g' } | % 176
-  \twoVoices { \acciaccatura c''8 bes'8( a') a' \mid r } { \acciaccatura a'8 g'8( f') f' s } | % 177
+  \twoVoices { \acciaccatura c''8 bes'8( a') a' r } { \acciaccatura a'8 g'8( f') f' r } | % 177
   R2 | % 178
   R2 | % 179
   R2 | % 180
   R2 | % 181
-  \twoVoices { \mid r8 a''16( f'') a''8-. \mid r } { s8 c''16( a') c''8 s } | % 182
-  \twoVoices { \mid r8 a''16( f'') a''8-. f'' } { s8 c''16( a') c''8-. c'' } | % 183
+  \twoVoices { r8 a''16( f'') a''8-. r } { r8 c''16( a') c''8 r } | % 182
+  \twoVoices { r8 a''16( f'') a''8-. f'' } { r8 c''16( a') c''8-. c'' } | % 183
   % p. 221 system 2
-  \twoVoices { e''8 \mid r \mid r bes'' } { bes'8 s s g'' } | % 184
-  \twoVoices { a''8 \mid r \mid r c''' } { f''8 s s es'' } | % 185
-  \twoVoices { bes''4 \mid r } { d''4 s } | % 186
+  \twoVoices { e''8 r r bes'' } { bes'8 r r g'' } | % 184
+  \twoVoices { a''8 r r c''' } { f''8 r r es'' } | % 185
+  \twoVoices { bes''4 r } { d''4 r } | % 186
   R2 | % 187
   R2 | % 188
   R2 | % 189
-  \twoVoices { \mid r8 f''16( d'') f''8-. \mid r } { s8 d''16( bes') d''8 s } | % 190
-  \twoVoices { \mid r8 f''16( d'') f''8-. bes''16( g'') } { s8 d''16( bes') d''8-. d'' } | % 191
-  \twoVoices { fis''8 \mid r \mid r fis'' } { c''8 s s c'' } | % 192
+  \twoVoices { r8 f''16( d'') f''8-. r } { r8 d''16( bes') d''8 r } | % 190
+  \twoVoices { r8 f''16( d'') f''8-. bes''16( g'') } { r8 d''16( bes') d''8-. d'' } | % 191
+  \twoVoices { fis''8 r r fis'' } { c''8 r r c'' } | % 192
   % p. 222 system 1
-  \twoVoices { g''8 \mid r a'' \mid r } { bes'8 s c'' s } | % 193
+  \twoVoices { g''8 r a'' r } { bes'8 r c'' r } | % 193
   \twoVoices { bes''8 d''( bes' g') } { bes'4 r } | % 194
   \twoVoices { f'4( e'8) f'-. } { R2 } | % 195
   \twoVoices { g'8-. a'-. bes'-. c''-. } { R2 } | % 196
@@ -1047,7 +1047,7 @@ clarinetti = {
   f''8-. e''-. g''-. f''-. | % 216
   a''8-. r b'-. r | % 217
   R2\fermata | % 218
-  r4 r\fermata | % 219
+  r4 r8\fermata r | % 219
   R2 | % 220
   % p. 223 system 2
   R2 | % 221
@@ -1056,13 +1056,13 @@ clarinetti = {
   R2 | % 224
   \twoVoices { r4 r8 c''16( a') } { R2 } | % 225
   \twoVoices { f''8-. c''16( a') f''8-. c''16( a') } { a'8 r a' r } | % 226
-  \twoVoices { f''8-. c''16( a') f''8 \mid r } { a'8 r a' s } | % 227
+  \twoVoices { f''8-. c''16( a') f''8 r } { a'8 r a' r } | % 227
   R2 | % 228
   R2 | % 229
   R2 | % 230
   % p. 224 system 1
   \twoVoices { r8_\f c''16( a') f''8-. c''16( a') } { a'8 r a' r } | % 231
-  \twoVoices { f''8 c''16( a') f''8 \mid r } { a'8 r a' s } | % 232
+  \twoVoices { f''8 c''16( a') f''8 r } { a'8 r a' r } | % 232
   R2 | % 233
   R2 | % 234
   R2 | % 235
@@ -1089,10 +1089,10 @@ clarinetti = {
   \twoVoices { g''8 r r c'' } { R2 } | % 254
   \twoVoices { a''2~ } { R2 } | % 255
   \twoVoices { a''2_\f~ } { f''2~ } | % 256
-  \twoVoices { a''4\fermata \mid r } { f''4 s } | % 257
+  \twoVoices { a''4\fermata r } { f''4 r } | % 257
   R2 | % 258
   R2 | % 259
-  R2\fermata | % 260
+  r4\fermata r | % 260
   R2\fermata | % 261
   R2 | % 262
   R2 | % 263
@@ -1174,14 +1174,14 @@ fagotti = {
   R2. | % 60
   R2. | % 61
   R2. | % 62
-  \twoVoices { r4 r16 bes,^"SOLO."( d f as8-.) as-. } { R2. } | % 63
+  \twoVoices { r4 r16 bes,^\p^"SOLO."( d f as8-.) as-. } { R2. } | % 63
   \twoVoices { as8.\fz( g16) g8-. r d-. d-. } { R2. } | % 64
   % p. 216 system 1
   \twoVoices { d8.\fz( es16) es8-. r r4 } { R2. } | % 65
   R2. | % 66
   \twoVoices { r4 r16 es( g bes es' d' c' bes) } { R2. } | % 67
   \twoVoices { bes8.( as16) as8-. r r4 } { R2. } | % 68
-  \twoVoices { r4 \mid r8 as-. as-. as-. } { R2. } | % 69
+  \twoVoices { r4 r8 as-. as-. as-. } { R2. } | % 69
   \twoVoices { as4( g8) r r4 } { R2. } | % 70
   % p. 216 system 2
   R2. | % 71
@@ -1264,11 +1264,11 @@ fagotti = {
   bes4 r | % 146
   bes,4 bes | % 147
   R2 | % 148
-  \twoVoices { \mid r8 es-._\p g-. r } { R2 } | % 149
-  \twoVoices { \mid r8 d-. bes-. r } { R2 } | % 150
-  \twoVoices { \mid r8 es des'4~ } { R2 } | % 151
+  \twoVoices { r8 es-._\p g-. r } { R2 } | % 149
+  \twoVoices { r8 d-. bes-. r } { R2 } | % 150
+  \twoVoices { r8 es des'4~ } { R2 } | % 151
   \twoVoices { des'2~ } { R2 } | % 152
-  \twoVoices { des'4\fermata \mid r } { r4\fermata s } | % 153
+  \twoVoices { des'4\fermata r } { r4\fermata r } | % 153
   % p. 220 system 2
   \absent 2*10 | % 154-163
   % p. 220 system 3
@@ -1302,7 +1302,7 @@ fagotti = {
   R2 | % 196
   \clef bass
   R2 | % 197
-  \twoVoices { bes4 \mid r } { \clef bass g4 s } | % 198
+  \twoVoices { bes4 r } { \clef bass g4 r } | % 198
   \twoVoices { bes4 r8 es' } { g4 r } | % 199
   \twoVoices { g'4( es'8) c' } { R2 } | % 200
   \twoVoices { bes4( a8) bes } { R2 } | % 201
@@ -1325,7 +1325,7 @@ fagotti = {
   es'8-. d'-. f'-. es'-. | % 216
   g'8-. r f r | % 217
   R2\fermata | % 218
-  r4 r\fermata | % 219
+  r4 r8\fermata r | % 219
   R2 | % 220
   % p. 223 system 2
   R2 | % 221
@@ -1363,14 +1363,14 @@ fagotti = {
   bes,4 bes | % 251
   % p. 225 system 1
   R2 | % 252
-  \twoVoices { \mid r8 es-._\p g-. r } { R2 } | % 253
-  \twoVoices { \mid r8 d-. bes-. r } { R2 } | % 254
-  \twoVoices { \mid r8 es-. des'4\<~ } { R2 } <>\! | % 255
+  \twoVoices { r8 es-._\p g-. r } { R2 } | % 253
+  \twoVoices { r8 d-. bes-. r } { R2 } | % 254
+  \twoVoices { r8 es-. des'4\<~ } { R2 } <>\! | % 255
   \twoVoices { des'2_\f~ } { R2 } | % 256
-  \twoVoices { des'4\fermata \mid r } { r4\fermata s } | % 257
+  \twoVoices { des'4\fermata r } { r4\fermata r } | % 257
   R2 | % 258
   R2 | % 259
-  R2\fermata | % 260
+  r4\fermata r | % 260
   R2\fermata | % 261
   R2 | % 262
   R2 | % 263
@@ -1428,21 +1428,21 @@ corni = {
   R2. | % 60
   <g g'>2._\p~ | % 61
   <g g'>4 r r | % 62
-  \twoVoices { \mid r4 \mid r d''8-._\p d''-. } { s4 s g'8 g' } | % 63
-  \twoVoices { d''8.( e''16) e''8 \mid r d''-. d''-. } { g'8.\fz( c''16) c''8 s g' g' } | % 64
+  \twoVoices { r4 r d''8-._\p d''-. } { r4 r g'8 g' } | % 63
+  \twoVoices { d''8.( e''16) e''8 r d''-. d''-. } { g'8.\fz( c''16) c''8 r g' g' } | % 64
   % p. 216 system 1
-  \twoVoices { d''8.( f''16) e''8-. \mid r \mid r4 } { g'4\fz c'8-. s s4 } | % 65
+  \twoVoices { d''8.( f''16) e''8-. r r4 } { g'4\fz c'8-. r r4 } | % 65
   R2. | % 66
   R2. | % 67
   R2. | % 68
-  \twoVoices { \mid r4 \mid r8 d''-._\p d''-. d''-. } { s4 s8 g' g' g' } | % 69
-  \twoVoices { d''8.( e''16) e''8 \mid r \mid r4 } { g'8.( c''16) c''8 s s4 } | % 70
+  \twoVoices { r4 r8 d''-._\p d''-. d''-. } { r4 r8 g' g' g' } | % 69
+  \twoVoices { d''8.( e''16) e''8 r r4 } { g'8.( c''16) c''8 r r4 } | % 70
   % p. 216 system 2
   R2. | % 71
   \twoVoices { c''4_\f^"SOLI." c''8 c'' } { e'4 e'8 e' } | % 72
   \twoVoices { \appoggiatura e''8 d''4 d'' } { g'4 g' } | % 73
   \twoVoices { g''4 d''8 f'' } { g4 g'8 d'' } | % 74
-  \twoVoices { \acciaccatura g''8 f''8( e'') e''-. \mid r } { \acciaccatura e''8 d''8( c'') c''-. s } | % 75
+  \twoVoices { \acciaccatura g''8 f''8( e'') e''-. r } { \acciaccatura e''8 d''8( c'') c''-. r } | % 75
   R2 | % 76
   R2 | % 77
   R2 | % 78
@@ -1451,13 +1451,13 @@ corni = {
   % p. 217 system 1
   <e' c''>8 r r <e' c''> | % 81
   <g' d''>8 r r <g' d''> | % 82
-  \twoVoices { e''8 \mid r c'' \mid r } { c''8 s c'' s } | % 83
+  \twoVoices { e''8 r c'' r } { c''8 r c'' r } | % 83
   \twoVoices { c''4 \mid r } { c''4 s } | % 84
   R2 | % 85
   R2 | % 86
   \twoVoices { \mid r4 \mid r8 c'' } { s4 s8 c'' } | % 87
   \twoVoices { c''8 \mid r \mid r c'' } { c''8 s s c'' } | % 88
-  \twoVoices { c''8 \mid r \mid r f'' } { c''8 s s d'' } | % 89
+  \twoVoices { c''8 r r f'' } { c''8 r r d'' } | % 89
   % p. 217 system 2
   <e'' g''>8 r r <e'' g''> | % 90
   <d'' f''>8 r <e'' g''> r | % 91
@@ -1517,9 +1517,9 @@ corni = {
   % p. 221 system 1
   R2 | % 173
   \twoVoices { c''4^"SOLI." c''8 c'' } { e'4 e'8 e' } | % 174
-  \twoVoices { \acciaccatura e''8 d''4 d'' } { g'4 g' } | % 175
+  \twoVoices { \appoggiatura e''8 d''4 d'' } { g'4 g' } | % 175
   \twoVoices { g''4 d''8 f'' } { g4 g'8 d'' } | % 176
-  \twoVoices { \acciaccatura g''8 f''8( e'') e'' \mid r } { \acciaccatura e''8 d''8( c'') c'' s } | % 177
+  \twoVoices { \slashedGrace { g''8 } f''8( e'') e'' r } { \slashedGrace { e''8 } d''8( c'') c'' r } | % 177
   R2 | % 178
   R2 | % 179
   R2 | % 180
@@ -1565,7 +1565,7 @@ corni = {
   R2 | % 216
   \proof "regrouped" { R2 } | % 217
   R2\fermata | % 218
-  R2\fermata | % 219
+  r4 r8\fermata r | % 219
   R2 | % 220
   % p. 223 system 2
   R2 | % 221
@@ -1610,7 +1610,7 @@ corni = {
   <c'' g''>4\fermata r | % 257
   R2 | % 258
   R2 | % 259
-  R2\fermata | % 260
+  r4\fermata r | % 260
   R2\fermata | % 261
   R2 | % 262
   R2 | % 263
@@ -1759,7 +1759,7 @@ violinoPrimo = {
   c''16( des'' c'' des'' c''8-.) c''-. | % 102
   c''4.( d''!16 es'' | % 103
   f''8) bes'-. bes'-. bes'-. | % 104
-  bes'4. c''16 d'' | % 105
+  bes'4.( c''16 d'') | % 105
   % p. 218 system 2
   es''8 r a' r | % 106
   bes'8 r r a'16( c'') | % 107
@@ -1780,7 +1780,7 @@ violinoPrimo = {
   % p. 219 system 1
   es''8 r r bes''16_\f( g'') | % 121
   es'''8-. bes''16( g'') es'''8-. bes''16( g'') | % 122
-  es'''8-. bes''16( g'') es'''8-. r | % 123
+  es'''8-. bes''16( g'') es'''8 r | % 123
   r8 bes'_\p bes' r | % 124
   r8 c'' c'' r | % 125
   d''8 r d'' r | % 126
@@ -2378,7 +2378,7 @@ viola = {
   bes4 r r | % 69
   r2 es'4~ | % 70
   % p. 216 system 2
-  es'8 r bes r bes r | % 71
+  es'8\repeatTie r bes r bes r | % 71
   es4 r | % 72
   bes4 r | % 73
   bes4 r | % 74
@@ -2673,7 +2673,7 @@ eva = {
   a'4( bes') r | % 61
   r2 c''16[( bes')] as'![( g')] | % 62
   g'8.[( f'16)] f'4 d''8 d'' | % 63
-  d''8.[( es''16)] es''4 f''8 f'' | % 64
+  \withVariant { d''8.[( es''16)] es''4 f''8 f'' } { d''8. es''16 s4 s } | % 64
   % p. 216 system 1
   f''8.[ fis''16] g''4 es''8 es'' | % 65
   es''16[( c'')] c''[( as')] g'4( as'8) f' | % 66
@@ -3592,7 +3592,7 @@ adam = {
   R2 | % 74
   r4 r8 bes, | % 75
   es4 es8 es | % 76
-  \withVariant { \appoggiatura g8 f4 f } { f2 } | % 77
+  \withVariant { \grace { g8 } f4 f } { f2 } | % 77
   bes4 f8 as | % 78
   as8. g16 g4 | % 79
   R2 | % 80
@@ -3635,7 +3635,7 @@ adam = {
   % p. 218 system 3
   c'8. bes16 bes4 | % 113
   R2 | % 114
-  r4\fermata r\fermata | % 115
+  r4\fermata r8\fermata r | % 115
   R2 | % 116
   r4 r8 bes | % 117
   es4. g8 | % 118
@@ -3749,7 +3749,7 @@ adam = {
   R2 | % 216
   R2 | % 217
   R2\fermata | % 218
-  r4 r\fermata | % 219
+  r4 r8\fermata r | % 219
   R2 | % 220
   % p. 223 system 2
   r4 r8 bes | % 221
@@ -4498,9 +4498,9 @@ bassi = {
   es2 r4 | % 67
   r8 c c c f, as, | % 68
   bes,2 r4 | % 69
-  r2 g,4 | % 70
+  r2 g,4( | % 70
   % p. 216 system 2
-  as,8 r bes, r bes, r | % 71
+  as,8) r bes, r bes, r | % 71
   es4 r | % 72
   bes,4 r | % 73
   bes,4 r | % 74

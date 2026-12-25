@@ -37,7 +37,7 @@ gabriel = {
   \withVariant { e'8 e' r g'16 a' bes'8 c''16 r a'4 } { e'4 s8 g' g' c'' s4 } | % 5
   % p. 048 system 3
   \withVariant { r8 c'' a' bes' c'' c'' r c'' } { s2 c''4. s8 } | % 6
-  \proof "reread" { es''8 c'' bes'16 a' g' f' bes'8 bes' r4 } | % 7
+  \withVariant { es''8 c'' bes'16 a' g' f' bes'8 bes' r4 } { s4 a'8. s16 bes'4 s } | % 7
   g'4. a'8 bes' f' r4 | % 8
   R1 | % 9
 }
@@ -49,7 +49,7 @@ gabrielText = \lyricmode {
   ge8 -- "ben,"4 und8 Obst -- bäu16 -- me8 die16 Früch -- te | % 4
   brin8 -- gen4 ih16 -- rer Art8 ge -- "mäss,"4 | % 5
   \skip 8 die8 ih -- ren Sa -- men4 in8 | % 6
-  \skip 1 | % 7
+  sich8 selbst ha16 -- ben auf der Er8 -- "de,"4. | % 7
   und4. es8 ward "so."4. | % 8
   \skip 1 | % 9
 }
@@ -61,7 +61,7 @@ gabrielEnglish = \lyricmode {
   seed4. and16 the fruit8 -- tree4 yiel16 -- ding | % 4
   fruit4. af8 -- ter his kind4 | % 5
   \skip 8 whose8 seed is in4. it8 -- | % 6
-  \skip 1 | % 7
+  self8 u -- pon8. the16 "earth,"2 | % 7
   and4. it8 was "so."4. | % 8
   \skip 1 | % 9
 }

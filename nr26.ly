@@ -116,21 +116,21 @@ flauti = {
 oboi = {
   \clef treble \key bes \major
   % p. 145 system 3
-  \twoVoices { \mid r4 \mid r8 c''_\f d'' c'' bes' c''16 d'' } { s4 s8 c'' d'' a' bes' bes' } | % 1
+  \twoVoices { r4 r8 c''_\f d'' c'' bes' c''16 d'' } { r4 r8 c'' d'' a' bes' bes' } | % 1
   \twoVoices { es''4. f''8 d''4 g''~ } { bes'4( a') bes' d'' } | % 2
   \twoVoices { g''4 f''~ bes''2 } { c''4 f''~ f''8 es'' es'' es'' } | % 3
   \twoVoices { a''2 g'' } { es''4 d''~ d''8 c'' c'' c'' } | % 4
   \twoVoices { f''2 es''8 d'' c''4\trill } { c''8 bes' bes' bes' c'' bes' g'' c'' } | % 5
   % p. 146 system 1
-  \twoVoices { bes'4 \mid r \mid r2 } { d''4 s s2 } | % 6
-  \twoVoices { \mid r2 f''4 g''~ } { s2 d'' } | % 7
+  \twoVoices { bes'4 r r2 } { d''4 r r2 } | % 6
+  \twoVoices { r2 f''4 g''~ } { r2 d'' } | % 7
   \twoVoices { g''4 f''~ bes''2 } { c''4 f''~ f''8 es'' es'' es'' } | % 8
   \twoVoices { a''2 g'' } { es''4 d''2 c''4~ } | % 9
   \twoVoices { f''2 es''4. d''8 } { c''4 bes' a'8 c''4 bes'8 } | % 10
   % p. 147 system 1
-  \twoVoices { c''8 a'' bes'' d'' c'' \mid r \mid r4 } { a'8 c'' f'' d''16 bes' a'8 s s4 } | % 11
-  \twoVoices { \mid r8 a'' bes'' d'' c'' \mid r \mid r4 } { s8 c'' f'' d''16 bes' a'8 s s4 } | % 12
-  \twoVoices { \mid r8 a'' bes'' d'' c''4 \mid r } { s8 c'' f'' d''16 bes' a'4 s } | % 13
+  \twoVoices { c''8 a'' bes'' d'' c'' r r4 } { a'8 c'' f'' d''16 bes' a'8 r r4 } | % 11
+  \twoVoices { r8 a'' bes'' d'' c'' r r4 } { r8 c'' f'' d''16 bes' a'8 r r4 } | % 12
+  \twoVoices { r8 a'' bes'' d'' c''4 r } { r8 c'' f'' d''16 bes' a'4 r } | % 13
   R1 | % 14
   % p. 148 system 1
   \twoVoices { \mid r2 \mid r8 bes''16 a'' g''8 f'' } { s2 s8 bes''16 a'' g''8 f'' } | % 15
@@ -140,16 +140,16 @@ oboi = {
   % p. 149 system 1
   \twoVoices { b'4 r r2 } { b'4 s s2 } | % 19
   R1 | % 20
-  \twoVoices { \mid r8 es'' es'' es'' c''2 } { s8 bes'! bes' es'' es''2 } | % 21
-  \twoVoices { \mid r8 f'' f'' f'' d''2 } { s8 a'! a' f'' f''2 } | % 22
+  \twoVoices { r8 es'' es'' es'' c''2 } { r8 bes'! bes' es'' es''2 } | % 21
+  \twoVoices { r8 f'' f'' f'' d''2 } { r8 a'! a' f'' f''2 } | % 22
   % p. 150 system 1
-  \twoVoices { \mid r8 g'' g'' g'' es'' d''16 es'' f''8 es'' } { s8 b' b' g'' es'' d''16 es'' f''8 es'' } | % 23
+  \twoVoices { r8 g'' g'' g'' es'' d''16 es'' f''8 es'' } { r8 b' b' g'' es'' d''16 es'' f''8 es'' } | % 23
   \twoVoices { d''8-. f''-. es''-. d''-. <a' c''> <f' a'>-. <f' bes'>-. <f' c''>-. } { d''8 d'' c'' bes' <a' c''> <f' a'> <f' bes'> <f' c''> } | % 24
   <f' d''>4 r r8 <a' c''>-. <bes' d''>-. <c'' es''>-. | % 25
   <d'' f''>4 r r8 <bes' d''>-. <bes' es''>-. <bes' f''>-. | % 26
   % p. 151 system 1
   <bes' g''>4 r8 <bes' es''> <bes' d''>4^(_\=1( <a' c''>)\=1) | % 27
-  \twoVoices { bes'8 a' bes' c'' d''4 \mid r } { bes'8 f' f' f' f'4 s } | % 28
+  \twoVoices { bes'8 a' bes' c'' d''4 r } { bes'8 f' f' f' f'4 r } | % 28
   r8 <a' c''>-. <bes' d''>-. <c'' es''>-. <d'' f''>4 r | % 29
   r8 <bes' d''>-. <bes' es''>-. <bes' f''>-. <bes' g''>4 r8 <bes' es''> | % 30
   \twoVoices { <bes' d''>4( <a' c''> bes') <es'' g''> } { <bes' d''>4( <a' c''> bes') <es'' g''> } | % 31
@@ -159,7 +159,7 @@ oboi = {
   \twoVoices { g''4 f''~ bes''2 } { c''4 f''~ f''8 es'' es'' es'' } | % 34
   \twoVoices { a''2 g''8 c''' f'' bes'' } { es''4 d''~ d''8 c''4 bes'8 } | % 35
   \twoVoices { es''8 d'' c''4 d''8 bes''4 a''8 } { a'8 bes' bes' a' bes' d'' c''4 } | % 36
-  \twoVoices { bes''4 \mid r \mid r2 } { bes'4 s s2 } | % 37
+  \twoVoices { bes''4 r r2 } { bes'4 r r2 } | % 37
 }
 
 fagotti = {
@@ -182,7 +182,7 @@ fagotti = {
   r8 f d bes, f es d c | % 13
   bes,8 g16 f es8 d c c' r c | % 14
   % p. 148 system 1
-  f8 f, r f g \clef tenor g'16 f' es'8 d' | % 15
+  \clef bass f8 f, r f g \clef tenor g'16 f' es'8 d' | % 15
   c'8 c r c' f' \clef bass f f f | % 16
   bes4. as8 g g, g a16 b | % 17
   c'8 g as g f4. fis8 | % 18
@@ -254,7 +254,7 @@ corni = {
   R1 | % 31
   % p. 152 system 1
   \twoVoices { \mid r2 \mid r4 c'' } { s2 s4 c'' } | % 32
-  \twoVoices { e''4 d'' c'' \mid r } { c''4 g' e' s } | % 33
+  \twoVoices { e''4 d'' c'' r } { c''4 g' e' r } | % 33
   R1 | % 34
   R1 | % 35
   R1 | % 36
@@ -304,7 +304,7 @@ clarini = {
   R1 | % 31
   % p. 152 system 1
   \twoVoices { \mid r2 \mid r4 c'' } { s2 s4 c'' } | % 32
-  \twoVoices { e''4 d'' c'' \mid r } { c''4 g' e' s } | % 33
+  \twoVoices { e''4 d'' c'' r } { c''4 g' e' r } | % 33
   R1 | % 34
   R1 | % 35
   R1 | % 36
@@ -1142,7 +1142,7 @@ bassi = {
   r8 f d bes, f es d c | % 13
   bes,8 g16 f es8 d c c' r c | % 14
   % p. 148 system 1
-  f8 f, r f g \clef tenor g'16^"Vcello." f' es'8 d' | % 15
+  \clef bass f8 f, r f g \clef tenor g'16^"Vcello." f' es'8 d' | % 15
   \proof "regrouped" { c'8 c r c' f' \clef bass f_"unis." f f } | % 16
   bes4. as8 g g, g a16 b | % 17
   c'8 g as g f4. fis8 | % 18

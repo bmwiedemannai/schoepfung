@@ -223,11 +223,11 @@ flauti = {
   % p. 107 system 2
   \absent 2*7 | % 47-53
   % p. 107 system 3
-  \twoVoices { \mid r8^"Fl." \acciaccatura gis''8 fis''32^\p( eis'' fis'' gis'') fis''8-. r } { R2 } | % 54
+  \twoVoices { r8^"Fl." \slashedGrace { gis''8 } fis''32^\p( eis'' fis'' gis'') fis''8-. r } { R2 } | % 54
   R2 | % 55
-  \twoVoices { \mid r8 \acciaccatura b''8 a''32( gis'' a'' b'') a''8-. r } { R2 } | % 56
+  \twoVoices { r8 \slashedGrace { b''8 } a''32( gis'' a'' b'') a''8-. r } { R2 } | % 56
   R2 | % 57
-  \twoVoices { \mid r8 \acciaccatura b''8 a''32( gis'' a'' b'') a''8-. r } { R2 } | % 58
+  \twoVoices { r8 \slashedGrace { b''8 } a''32( gis'' a'' b'') a''8-. r } { R2 } | % 58
   \twoVoices { r4 r8 e'' } { R2 } | % 59
   \twoVoices { a''8.\trill( gis''16) a''8( cis''') } { R2 } | % 60
   % p. 108 system 1
@@ -259,7 +259,7 @@ flauti = {
   R2 | % 83
   \proof "regrouped" { R2 } | % 84
   R2 | % 85
-  \twoVoices { \mid r8 fis''4_\f^"I°"( ais''8) } { R2 } | % 86
+  \twoVoices { r8 fis''4_\f^"I°"( ais''8) } { R2 } | % 86
   \proof "regrouped" { \twoVoices { b''8( d''' cis''' eis'') } { R2 } } | % 87
   \twoVoices { fis''8 r r4 } { R2 } | % 88
   % p. 109 system 2
@@ -292,7 +292,7 @@ flauti = {
   R2 | % 119
   \twoVoices { a''4^\f r } { R2 } | % 120
   R2 | % 121
-  \twoVoices { r4\fermata gis''\fz\fermata } { r2 } | % 122
+  \twoVoices { r4\fermata gis''\fz\fermata } { R2 } | % 122
   % p. 111 system 2
   R2\fermata | % 123
   R2\fermata | % 124
@@ -367,9 +367,9 @@ oboi = {
   R2 | % 83
   \proof "regrouped" { R2 } | % 84
   R2 | % 85
-  \twoVoices { fis''2~ } { r8 ais'_\f( b' cis'')( } | % 86
+  \twoVoices { fis''2^\f~ } { r8 ais'_\f( b' cis'')( } | % 86
   \twoVoices { fis''8( b'' a'' eis'') } { d''4)( cis''8 b') } | % 87
-  \twoVoices { fis''8 \mid r \mid r4 } { a'8 s s4 } | % 88
+  \twoVoices { fis''8 r r4 } { a'8 r r4 } | % 88
   % p. 109 system 2
   \absent 2*5 | % 89-93
   % p. 109 system 3
@@ -458,7 +458,7 @@ fagotti = {
   R2 | % 40
   R2 | % 41
   R2 | % 42
-  \twoVoices { e16_\p( gis b e') dis'8.( e'32 fis') } { R2 } | % 43
+  \twoVoices { e16_\p^"SOLO."( gis b e') dis'8.( e'32 fis') } { R2 } | % 43
   \twoVoices { e'16( gis' e' b) a8.( b32 a) } { R2 } | % 44
   \twoVoices { gis16( b) e'-. e'-. dis'8.( e'32 fis') } { R2 } | % 45
   \twoVoices { e'16( gis' e' b) a8.( b32 a) } { R2 } | % 46
@@ -554,8 +554,7 @@ corni = {
   <c'' e''>16-. <c'' e''>-. <c'' e''>-. r r4 | % 11
   R2 | % 12
   R2 | % 13
-  \clef bass
-  R2 | % 14
+  \clef treble R2 \clef bass | % 14
   \clef bass <c, c>2_\p~ | % 15
   % p. 106 system 1
   \proof "regrouped" { <c, c>2 } | % 16
@@ -627,9 +626,9 @@ violinoPrimo = {
   d''8 fis''4\fz( e''16 d'') | % 17
   cis''16_\p( e'' d'' b') a'( cis'' b' gis') | % 18
   e''16_\f a' a''8~ a''16_\f\> gis''32-. fis''-. e''-. d''-. cis''-. b'-.\! | % 19
-  a'8-._\p r16 cis'' \acciaccatura cis''8 b'16( a' b' e'') | % 20
+  a'8-._\p r16 cis'' \slashedGrace { cis''8 } b'16( a' b' e'') | % 20
   e''16-.\fz a' a''8~ a''16\fz\> gis''32-. fis''-. e''-. d''-. cis''-. b'-.\! | % 21
-  a'8-._\p r16 cis'' \acciaccatura cis''8 b'16( a' b' e'') | % 22
+  a'8-._\p r16 cis'' \slashedGrace { cis''8 } b'16( a' b' e'') | % 22
   % p. 106 system 2
   a'8 r r16 fis''( e'' gis') | % 23
   a'8 r r16 fis'( e' gis) | % 24
@@ -666,11 +665,11 @@ violinoPrimo = {
   e'16( cis'' e'' d'') cis''( b' a' gis') | % 52
   a'8 r r4 | % 53
   % p. 107 system 3
-  r8 \acciaccatura g''8 fis''32( eis'' fis'' gis'') fis''8-. r | % 54
+  r8 \slashedGrace { gis''8 } fis''32( eis'' fis'' gis'') fis''8-. r | % 54
   R2 | % 55
-  r8 \acciaccatura b''8 a''32( gis'' a'' b'') a''8-. r | % 56
+  r8 \slashedGrace { b''8 } a''32( gis'' a'' b'') a''8-. r | % 56
   R2 | % 57
-  r8 \acciaccatura b''8 a''32( gis'' a'' b'') a''8-. r | % 58
+  r8 \slashedGrace { b''8 } a''32( gis'' a'' b'') a''8-. r | % 58
   r4 r8 e' | % 59
   a'8.\trill( gis'16) a'8( cis'') | % 60
   % p. 108 system 1
@@ -1019,14 +1018,14 @@ viola = {
   d'2_\p( | % 89
   cis'2) | % 90
   d'8 d'16 cis' b8 e' | % 91
-  a4 r16 r32 g \appoggiatura a16 g16 fis32-. g-. | % 92
+  a4 r16 r32 g \appoggiatura a32 g16 fis32-. g-. | % 92
   fis8 fis' r16 r32 fis g( fis g fis) | % 93
   % p. 109 system 3
-  g8-. g'-. r16 r32 g \appoggiatura a16 g16 fis32-. g-. | % 94
-  a8-. a'-. r16 r32 g \appoggiatura a16 g16 fis32-. g-. | % 95
-  fis8-. fis'-. r16 r32 d' \appoggiatura e'16 d'16 cis'32-. d'-. | % 96
+  g8-. g'-. r16 r32 g \appoggiatura a32 g16 fis32-. g-. | % 94
+  a8-. a'-. r16 r32 g \appoggiatura a32 g16 fis32-. g-. | % 95
+  fis8-. fis'-. r16 r32 d' \appoggiatura e'32 d'16 cis'32-. d'-. | % 96
   fis8-. fis'-. r16 r32 fis g( fis g fis) | % 97
-  g8-. g'-. r16 r32 g \appoggiatura a16 g16 fis32-. g-. | % 98
+  g8-. g'-. r16 r32 g \appoggiatura a32 g16 fis32-. g-. | % 98
   % p. 110 system 1
   a8 r a r | % 99
   d'8 r a' r | % 100
@@ -1112,7 +1111,7 @@ gabriel = {
   % p. 107 system 2
   b'8. b'16 b'8 cis''16[( dis'')] | % 47
   e''4 r8 e'' | % 48
-  e''4( dis''16[ cis'')] b'( a') | % 49
+  e''4( dis''16[ cis'')] b' a' | % 49
   gis'8( b'4) dis'8 | % 50
   e'4 r | % 51
   r4 r8 e'^"Uriel." | % 52
@@ -1865,9 +1864,9 @@ raphael = {
   % p. 109 system 2
   a4. fis16[( d)] | % 89
   a,8. b,16 a,4 | % 90
-  \proof "reread" { \withVariant { d8. e16 fis8 gis } { s8 s16 a, s4 } } | % 91
+  d8. e16 fis8 gis | % 91
   a8. a,16 a,4 | % 92
-  r4 r8 d | % 93
+  \withVariant { r4 r8 d } { r2 } | % 93
   % p. 109 system 3
   b4. g16 e | % 94
   a4. cis8 | % 95
@@ -2218,21 +2217,20 @@ violoncello = {
   d,2^\p^"Vcello."( | % 89
   cis,2) | % 90
   d,8 d16 cis b,8 e | % 91
-  a,4 r16 r32 g, \appoggiatura a,16 g,16 fis,32-. g,-. | % 92
-  fis,8-. fis-. r16 r32 fis, \appoggiatura gis,16 fis,16 e,32-. fis,-. | % 93
+  a,4 r16 r32 g, \appoggiatura a,32 g,16 fis,32-. g,-. | % 92
+  fis,8-. fis-. r16 r32 fis, \appoggiatura gis,32 fis,16 e,32-. fis,-. | % 93
   % p. 109 system 3
-  g,8-. g-. r16 r32 g, \appoggiatura a,16 g,16 fis,32-. g,-. | % 94
-  a,8-. a-. r16 r32 g, \appoggiatura a,16 g,16 fis,32-. g,-. | % 95
-  fis,8-. fis-. r16 r32 d, \appoggiatura e,16 d,16 cis,32-. d,-. | % 96
-  fis,8-. fis-. r16 r32 fis, \appoggiatura g,16 fis,16 e,32-. fis,-. | % 97
-  g,8-. g-. r16 r32 g, \appoggiatura a,16 g,16 fis,32-. g,-. | % 98
+  g,8-. g-. r16 r32 g, \appoggiatura a,32 g,16 fis,32-. g,-. | % 94
+  a,8-. a-. r16 r32 g, \appoggiatura a,32 g,16 fis,32-. g,-. | % 95
+  fis,8-. fis-. r16 r32 d, \appoggiatura e,32 d,16 cis,32-. d,-. | % 96
+  fis,8-. fis-. r16 r32 fis, \appoggiatura g,32 fis,16 e,32-. fis,-. | % 97
+  g,8-. g-. r16 r32 g, \appoggiatura a,32 g,16 fis,32-. g,-. | % 98
   % p. 110 system 1
   a,8 r a, r | % 99
   d8 r r4 | % 100
   r4 \clef tenor fis'( | % 101
   d'8) b gis! e | % 102
-  \clef bass
-  a4 r | % 103
+  a4 r \clef bass | % 103
   r4 \clef bass e( | % 104
   a8) r a, r | % 105
   % p. 110 system 2
@@ -2415,12 +2413,12 @@ contrabasso = {
   d2_\p^"Basso."( | % 89
   \proof "regrouped" { cis2) } | % 90
   d8 d16 cis b,8 e | % 91
-  a,4 r16 r32 g, \appoggiatura a,16 g,16 fis,32-. g,-. | % 92
+  a,4 r16 r32 g, \appoggiatura a,32 g,16 fis,32-. g,-. | % 92
   fis,8 fis r16 r32 fis, g,( fis, g, fis,) | % 93
   % p. 109 system 3
-  g,8-. g-. r16 r32 g, \appoggiatura a,16 g,16 fis,32-. g,-. | % 94
-  a,8-. a-. r16 r32 g, \appoggiatura a,16 g,16 fis,32-. g, | % 95
-  fis,8 fis r16 r32 d d16 cis32 d | % 96
+  g,8-. g-. r16 r32 g, \appoggiatura a,32 g,16 fis,32-. g,-. | % 94
+  a,8-. a-. r16 r32 g, \appoggiatura a,32 g,16 fis,32-. g, | % 95
+  fis,8-. fis-. r16 r32 d \appoggiatura e32 d16 cis32-. d-. | % 96
   fis,8-. fis-. r16 r32 fis, g,( fis, g, fis,) | % 97
   g,8-. g-. r16 r32 g, \appoggiatura a,32 g,16 fis,32 g,-. | % 98
   % p. 110 system 1

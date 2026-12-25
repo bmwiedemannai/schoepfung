@@ -34,7 +34,7 @@ uriel = {
   \transposition c
   r4 d''8 g' c''4 r | % 1
   \withVariant { c''4. c''8 c'' g' c'' d'' } { s4 s8 c''16 c'' s8 g'16 g' s4 } | % 2
-  \twoVoices { e''8 d''16 e'' c''8 c'' r4 c''8 d'' } { e''8. d''16 c''4 s2 } | % 3
+  \withVariant { e''8 d''16 e'' c''8 c'' r4 c''8 d'' } { e''8. d''16 c''4 s2 } | % 3
   % p. 067 system 2
   \withVariant { bes'8 g'16 a' bes'8 c'' a' a' r a' } { bes'8. s16 s8 c''16 g' a'4 r } | % 4
   \withVariant { cis''4 cis''8 e'' e''4 g'8 a' } { s2 e''8 g' s4 } | % 5
@@ -50,7 +50,7 @@ uriel = {
 urielText = \lyricmode {
   \skip 4 Und8 Gott "sprach:"2 | % 1
   Es4. "sei'n"8 Lich -- ter an der | % 2
-  \skip 1 | % 3
+  Fe8 -- ste16 des Him8 -- "mels,"4. um8 den | % 3
   Tag8 von16 der Nacht8 zu schei -- "den,"4 und8 | % 4
   Licht4 auf8 der Er4 -- de8 zu | % 5
   ge8 -- "ben,"4. und4 es8 "sei'n" | % 6
@@ -64,9 +64,9 @@ urielText = \lyricmode {
 urielEnglish = \lyricmode {
   \skip 4 And8 God "said:"2 | % 1
   Let4. there16 be lights8 in16 the fir8 -- ma -- | % 2
-  \skip 1 | % 3
+  ment8. of16 "hea-ven,"2 to8 di -- | % 3
   vide8. the16 day8 from16 the night2 | % 4
-  and4 to8 give light u -- pon the | % 5
+  and4 to8 give light up -- on the | % 5
   "earth,"2 and4 let8 them | % 6
   be4. for8 signs4 and8 for | % 7
   sea8 -- sons4 and16 for days4 and8. for16 | % 8

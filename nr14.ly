@@ -116,7 +116,7 @@ gabrielText = \lyricmode {
   ha8 -- "ben,"4 und8 Vö -- "gel,"4 die8 | % 7
   ü8 -- ber16 der Er8 -- de flie -- gen mö -- gen | % 8
   \skip 4 in8 dem of -- fe16 -- nen Fir8 -- ma -- | % 9
-  \skip 1 | % 10
+  men8 -- te4 des8 Him -- "mels."4. | % 10
   \skip 1 | % 11
 }
 
@@ -130,7 +130,7 @@ gabrielEnglish = \lyricmode {
   "life,"4. and8 "fowl,"2 | % 7
   \skip 8 that16 may fly8 a -- bove the earth4 | % 8
   \skip 4 in8 the o8. -- pen16 fir8 -- ma -- | % 9
-  \skip 1 | % 10
+  ment4. of8 hea -- "ven."4. | % 10
   \skip 1 | % 11
 }
 

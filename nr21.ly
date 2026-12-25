@@ -134,8 +134,8 @@ flauti = {
   R2. | % 46
   % p. 130 system 1
   R2. | % 47
-  e''8.( fis''16 e''8) \appoggiatura { a''16 b''16 } cis'''4( b''32 a'' gis'' fis'') | % 48
-  e''8.( fis''16 e''8) \appoggiatura { b''16 cis'''16 } d'''4( cis'''8) | % 49
+  e''8.( fis''16 e''8) \appoggiatura { a''32 b''32 } cis'''4( b''32 a'' gis'' fis'') | % 48
+  e''8.( fis''16 e''8) \appoggiatura { b''32 cis'''32 } d'''4( cis'''8) | % 49
   b''8.( cis'''16 d'''8) a''8.( b''16 gis''8) | % 50
   a''8.( e''16) cis'''8-. a'' r4 | % 51
   R2. | % 52
@@ -276,14 +276,14 @@ violinoPrimo = {
   d'''4 r as4.\trill( g16 as) | % 9
   g4 r <bes' bes''> r | % 10
   R1 | % 11
-  des'1\trill_\ff | % 12
-  \appoggiatura { c'16 des'16 } g8 r r4 r as16_\f( bes c' des') | % 13
+  \afterGrace des'1\trill_\ff { c'16 des' } | % 12
+  g8 r r4 r as16_\f( bes c' des') | % 13
   % p. 128 system 2
-  es'4-.^"Viol.I." r r c'16( des' es'! f'32 g' | % 14
+  es'4-.^"Viol.I."\repeatTie r r c'16( des' es'! f'32 g' | % 14
   as'4) r r es'16( f' g' as'!32 bes' | % 15
   c''4) r8 r16 c''32( des'' es''8.) \tuplet 3/2 { es''32( f'' g'' } as''8.) as''32( bes'' | % 16
   c'''4) r r2 | % 17
-  R2.. | % 18
+  r2 r4 r8 | % 18
   % p. 128 system 3
   as8-._\f | % 19
   as4-. as8-. as4-. as8-. | % 20
@@ -327,7 +327,7 @@ violinoPrimo = {
   g'2.~ | % 53
   % p. 130 system 2
   g'4. r\fermata | % 54
-  \proof "regrouped" { fis'2:16-._\p fis':16 } | % 55
+  \proof "regrouped" { fis'2:16\dotRow #8 _\p fis':16 } | % 55
   \proof "regrouped" { fis'2:16 fis':16 } | % 56
   e'2:16 e':16 | % 57
   e'8 r r4 r2 | % 58
@@ -355,17 +355,17 @@ violinoSecondo = {
   R1 | % 7
   % p. 128 system 1
   as1_\ff^"Viol.II." | % 8
-  as1\trill | % 9
-  \appoggiatura { g16 as16 } g4 r <g es' es''> r | % 10
+  \afterGrace as1\trill { g16 as } | % 9
+  g4 r <g es' es''> r | % 10
   R1 | % 11
-  des'1\trill_\ff | % 12
-  \appoggiatura { c'16 des'16 } g8 r r4 r as16_\f( bes c' des') | % 13
+  \afterGrace des'1\trill_\ff { c'16 des' } | % 12
+  g8 r r4 r as16_\f( bes c' des') | % 13
   % p. 128 system 2
-  es'4-.^"Viol.II." r r c'16( des' es'! f'32 g' | % 14
+  es'4-.^"Viol.II."\repeatTie r r c'16( des' es'! f'32 g' | % 14
   as'4) r r es'16( f' g' as'!32 bes' | % 15
   c''4) r <as es' c''> <as es' c''> | % 16
   <as es' c''>4 r r2 | % 17
-  R2.. | % 18
+  r2 r4 r8 | % 18
   % p. 128 system 3
   as8-._\f | % 19
   as4-. as8-. as4-. as8-. | % 20
@@ -409,7 +409,7 @@ violinoSecondo = {
   cis'2.~ | % 53
   % p. 130 system 2
   cis'4. r\fermata | % 54
-  \proof "regrouped" { a2:16-._\p a:16 } | % 55
+  \proof "regrouped" { a2:16\dotRow #8 _\p a:16 } | % 55
   \proof "regrouped" { a2:16 d':16 } | % 56
   ais2:16 ais:16 | % 57
   ais8 r r4 r2 | % 58
@@ -437,17 +437,17 @@ viola = {
   bes4_\f r r2 | % 7
   % p. 128 system 1
   as1_\ff^"Viola." | % 8
-  as1\trill | % 9
-  \appoggiatura { g16 as16 } g4 r <es g es'> r | % 10
+  \afterGrace as1\trill { g16 as } | % 9
+  g4 r <es g es'> r | % 10
   R1 | % 11
-  des1\trill_\ff | % 12
-  \appoggiatura { c16 des16 } g8 r r4 r as16_\f( bes c' des') | % 13
+  \afterGrace des1\trill_\ff { c16 des } | % 12
+  g8 r r4 r as16_\f( bes c' des') | % 13
   % p. 128 system 2
-  es'4-.^"Viola." r r c'16( des' es'! f'32 g' | % 14
+  es'4-.^"Viola."\repeatTie r r c'16( des' es'! f'32 g' | % 14
   as'4) r r es'16( f' g' as'!32 bes' | % 15
   c''4) r <c' es'> <c' es'> | % 16
   <c' es'>4 r r2 | % 17
-  R2.. | % 18
+  r2 r4 r8 | % 18
   % p. 128 system 3
   as8-._\f | % 19
   as4-. as8-. as4-. as8-. | % 20
@@ -491,7 +491,7 @@ viola = {
   e'2.~ | % 53
   % p. 130 system 2
   e'4. r\fermata | % 54
-  d'2:16-. d':16 | % 55
+  d'2:16\dotRow #8  d':16 | % 55
   \proof "regrouped" { d'2:16 d':16 } | % 56
   cis'2:16 cis':16 | % 57
   cis'8 r r4 r2 | % 58
@@ -528,7 +528,7 @@ raphael = {
   R1 | % 14
   R1 | % 15
   R1 | % 16
-  r4 r8 es as16 as as8. as16 es es | % 17
+  \withVariant { \twoVoices { r4 r8 es as as8. as16 es es } { s2 s16 as s8 s4 } } { s2 as16 r as as as8 s } | % 17
   c'8 bes16 c' as4 r r8 | % 18
   % p. 128 system 3
   R8 | % 19
@@ -573,7 +573,7 @@ raphael = {
   e16 fis g8 g g4 e8 | % 53
   % p. 130 system 2
   \withVariant { cis8 cis r b4\fermata a16[( g)] } { cis4 cis8 s4. } | % 54
-  \withVariant { \appoggiatura g8 fis4 r r8 a fis a } { s2 s4 fis16 fis fis a } | % 55
+  \withVariant { \grace { g8 } fis4 r r8 a fis a } { s2 s4 fis16 fis fis a } | % 55
   \proof "regrouped" { \withVariant { a8. d16 d8 a d'4. b8 } { d4. s8 s2 } } | % 56
   \withVariant { ais4 ais r r8 ais } { s4 r s2 } | % 57
   \withVariant { cis'4 e8 fis d d r4 } { s2 d4 s } | % 58
@@ -605,7 +605,7 @@ raphaelText = \lyricmode {
   \skip 1 | % 14
   \skip 1 | % 15
   \skip 1 | % 16
-  \skip 1 | % 17
+  \skip 4. Hier8 schiesst16 der ge8. -- len16 -- ki -- ge | % 17
   Ti8 -- ger16 em -- "por."1*5/8 | % 18
   \skip 8 | % 19
   \skip 2. | % 20
@@ -674,7 +674,7 @@ raphaelEnglish = \lyricmode {
   \skip 1 | % 14
   \skip 1 | % 15
   \skip 1 | % 16
-  \skip 1 | % 17
+  \skip 4. In8 sud -- den16 leaps the8 flexible | % 17
   ty8 -- ger16 ap -- "pears."1*5/8 | % 18
   \skip 8 | % 19
   \skip 2. | % 20
@@ -739,19 +739,19 @@ violoncello = {
   bes,4_\f r r2 | % 7
   % p. 128 system 1
   as,1_\ff | % 8
-  as,1\trill | % 9
-  \appoggiatura { g,16 as,16 } g,4 r <es, g, es> r | % 10
+  \afterGrace as,1\trill { g,16 as, } | % 9
+  g,4 r <es, g, es> r | % 10
   R1 | % 11
-  des,1\trill_\ff | % 12
-  \appoggiatura { c,16 des,16 } g,8 r r4 r as,16_\f( bes, c des) | % 13
+  \afterGrace des,1\trill_\ff { c,16 des, } | % 12
+  g,8 r r4 r as,16_\f( bes, c des) | % 13
   % p. 128 system 2
-  es4-. r r c16( des es! f32 g | % 14
+  es4-.\repeatTie r r c16( des es! f32 g | % 14
   as4) r r es16( f g as!32 bes | % 15
   c'4) r as,-. as,-. | % 16
   as,4-. r r2 | % 17
   R2.. | % 18
   % p. 128 system 3
-  as,8_\f | % 19
+  as,8-._\f | % 19
   as,4-. as,8-. as,4-. as,8-. | % 20
   as,4-. as,8-. as,4-. as,8-. | % 21
   as,4-. as,8-. as,4-. as,8-. | % 22
@@ -793,7 +793,7 @@ violoncello = {
   a,2.~ | % 53
   % p. 130 system 2
   a,4. r\fermata | % 54
-  \proof "regrouped" { d2:16-._\p d:16 } | % 55
+  \proof "regrouped" { d2:16\dotRow #8 _\p d:16 } | % 55
   \proof "regrouped" { d2:16 b,:16 } | % 56
   fis2:16 fis:16 | % 57
   fis8 r r4 r2 | % 58
@@ -831,9 +831,9 @@ contrabasso = {
   as4) r r es16( f g as!32 bes | % 15
   c'4) r as,-. as,-. | % 16
   as,4-. r r2 | % 17
-  R2.. | % 18
+  r2 r4 r8 | % 18
   % p. 128 system 3
-  as,8-. | % 19
+  as,8-.^\f | % 19
   as,4-. as,8-. as,4-. as,8-. | % 20
   as,4-. as,8-. as,4-. as,8-. | % 21
   as,4-. as,8-. as,4-. as,8-. | % 22
@@ -844,11 +844,11 @@ contrabasso = {
   % p. 129 system 1
   es4 r r | % 27
   R2. | % 28
-  as8-. es-. g-. as-. es-. \appoggiatura { as16 g16 f16 } g8 | % 29
+  as8-. es-. g-. as-. es-. \appoggiatura { as32 g32 f32 } g8 | % 29
   as8-. es-. b!-. c'-. as-. e-. | % 30
-  f8 c e! f c \appoggiatura { f16 e16 d16 } e8 | % 31
+  f8 c e! f c \appoggiatura { f32 e32 d32 } e8 | % 31
   f8 c g as f c | % 32
-  des8 as, c des as, \appoggiatura { des16 c16 bes,16 } c8 | % 33
+  des8 as, c des as, \appoggiatura { des32 c32 bes,32 } c8 | % 33
   des8 des des des des des | % 34
   % p. 129 system 2
   des4 r r | % 35
@@ -859,7 +859,7 @@ contrabasso = {
   r8. des16 des4 r | % 40
   % p. 129 system 3
   \key a \major
-  a,!4^"pizz." r r | % 41
+  a,!4_\p^"pizz." r r | % 41
   R2. | % 42
   R2. | % 43
   R2. | % 44
@@ -875,7 +875,7 @@ contrabasso = {
   a,2.~ | % 53
   % p. 130 system 2
   a,4. r\fermata | % 54
-  \proof "regrouped" { d2:16-._\p d:16 } | % 55
+  \proof "regrouped" { d2:16\dotRow #8 _\p d:16 } | % 55
   \proof "regrouped" { d2:16 b,:16 } | % 56
   fis2:16 fis:16 | % 57
   fis8 r r4 r2 | % 58

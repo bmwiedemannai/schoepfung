@@ -283,7 +283,7 @@ flauti = {
   g''2~ g''8( fis'' g'' e'') | % 88
   d''4 r r2 | % 89
   R1 | % 90
-  r4 r r\fermata r | % 91
+  r2 r4\fermata r | % 91
   R1 | % 92
   % p. 046 system 1
   R1 | % 93
@@ -326,9 +326,9 @@ oboi = {
   R1 | % 1
   \proof "regrouped" { <d'' f''>1_\f~ } | % 2
   <d'' f''>1 | % 3
-  \proof "fix" { <cis'' e''>1~ } | % 4
+  <cis'' e''~>1 | % 4
   % p. 038 system 1
-  <cis'' e''>1 | % 5
+  <cis'' e''>1\repeatTie | % 5
   <c''! es''>1~ | % 6
   <c'' es''>1 | % 7
   <bes' d''>1~ | % 8
@@ -336,7 +336,7 @@ oboi = {
   <bes' d''>1 | % 9
   \twoVoices { cis''2 d'' } { a'1 } | % 10
   \twoVoices { cis''4 g'' f'' d'' } { a'4 e'' f'' d'' } | % 11
-  \twoVoices { cis''4 cis'' cis'' \mid r } { cis''4 e'' a'' s } | % 12
+  \twoVoices { cis''4 cis'' cis'' r } { cis''4 e'' a'' r } | % 12
   % p. 039 system 1
   R1 | % 13
   R1 | % 14
@@ -366,7 +366,7 @@ oboi = {
   \twoVoices { e''4) r f''2 } { e''2( f''4) r } | % 34
   \twoVoices { e''2 g'' } { e''2 c''~ } | % 35
   % p. 041 system 2
-  \twoVoices { f''4 s s2 } { c''4 s s2 } | % 36
+  \twoVoices { f''4 r r2 } { c''4 s s2 } | % 36
   \proof "regrouped" { \twoVoices { a''2( bes'') } { f''2( g'') } } | % 37
   \twoVoices { a''4 r r2 } { a''4 s s2 } | % 38
   \twoVoices { a''1( } { c''1 } | % 39
@@ -376,13 +376,13 @@ oboi = {
   R1 | % 42
   R1 | % 43
   R1 | % 44
-  \twoVoices { \mid r4 f''2_\f( e''4) } { s4 f''2 e''4 } | % 45
-  \twoVoices { f''4 \mid r g'' \mid r } { f''4 s e'' s } | % 46
-  \twoVoices { a''4 f''2( e''4) } { f''4 f''2 e''4 } | % 47
+  \twoVoices { r4 f''2_\f( e''4) } { r4 f''2( e''4) } | % 45
+  \twoVoices { f''4 r g'' r } { f''4 r e'' r } | % 46
+  \twoVoices { a''4 f''2( e''4) } { f''4 f''2( e''4) } | % 47
   % p. 042 system 2
-  \twoVoices { f''4 \mid r g'' \mid r } { f''4 s e'' s } | % 48
-  \twoVoices { a''4 \mid r \mid r2 } { f''4 s s2 } | % 49
-  \twoVoices { \mid r2 f''_\p^"SOLI."~ } { s2 a'\( } | % 50
+  \twoVoices { f''4 r g'' r } { f''4 r e'' r } | % 48
+  \twoVoices { a''4 r r2 } { f''4 r r2 } | % 49
+  \twoVoices { r2 f''_\p^"SOLI."~ } { r2 a'\( } | % 50
   \twoVoices { f''2( e''4) g''~ } { g'2. a'8 bes'\) } | % 51
   \twoVoices { g''4 c''8( f'' a''4 g'') } { a'2.( c''4) } | % 52
   \twoVoices { fis''2.( a''4) } { c''1~ } | % 53
@@ -401,7 +401,7 @@ oboi = {
   \twoVoices { a''1 } { e''2 d''~ } | % 64
   \twoVoices { g''1 } { d''2 cis'' } | % 65
   % p. 044 system 1
-  \twoVoices { f''4 \mid r \mid r2 } { d''4 s s2 } | % 66
+  \twoVoices { f''4 r r2 } { d''4 r r2 } | % 66
   R1 | % 67
   R1 | % 68
   R1 | % 69
@@ -429,7 +429,7 @@ oboi = {
   R1 | % 88
   R1 | % 89
   \proof "regrouped" { R1 } | % 90
-  R1\fermata | % 91
+  r2 r4\fermata r | % 91
   R1 | % 92
   % p. 046 system 1
   R1 | % 93
@@ -471,8 +471,7 @@ fagotti = {
   % p. 037 system 5
   d2_\f^"a 2." r | % 1
   d2 r | % 2
-  \clef tenor
-  d2 r | % 3
+  \clef bass d2 r \clef tenor | % 3
   \proof "fix" { \clef tenor g'1~ } | % 4
   % p. 038 system 1
   g'1 | % 5
@@ -576,7 +575,7 @@ fagotti = {
   R1 | % 88
   R1 | % 89
   \proof "regrouped" { R1 } | % 90
-  R1\fermata | % 91
+  r2 r4\fermata r | % 91
   R1 | % 92
   % p. 046 system 1
   R1 | % 93
@@ -708,8 +707,7 @@ corni = {
   \transposition d
   <c' c''>2_\f r | % 1
   <c' c''>2 r | % 2
-  \clef bass
-  R1 | % 3
+  \clef treble R1 \clef bass | % 3
   \clef bass <c, c>2 r | % 4
   % p. 038 system 1
   R1 | % 5
@@ -838,7 +836,7 @@ corni = {
   R1 | % 108
   \clef bass <c, c>1_\pp~ | % 109
   <c, c>1~ | % 110
-  <c, c>4 r r2\fermata | % 111
+  <c, c>4 r r\fermata r | % 111
   R1 \clef treble | % 112
   % p. 047 system 2
   r2 r4 <e' c''> | % 113
@@ -1337,7 +1335,7 @@ raphael = {
   c'2 r | % 35
   % p. 041 system 2
   f8[( a)] c' a g[( bes)] d' bes | % 36
-  \withVariant { a4 f r g } { s4 r s2 } | % 37
+  \withVariant { a4 f r g } { a4 r s2 } | % 37
   a4 bes c' d' | % 38
   es'2. es4 | % 39
   d4 f bes d' | % 40
@@ -1422,7 +1420,7 @@ raphael = {
   r2 r4 a, | % 108
   d1~ | % 109
   d2 d | % 110
-  d2.\fermata \appoggiatura { g16 b16 d'16 b16 g16 d16 b,16 g,16 } g,4 | % 111
+  d2.\fermata \grace { g16 b16 d'16 b16 g16 d16 b,16 g,16 } g,4 | % 111
   a,2. a,4 | % 112
   % p. 047 system 2
   d2 r | % 113
@@ -1752,10 +1750,9 @@ violoncello = {
   d1 | % 53
   g2.( fis4) | % 54
   % p. 043 system 1
-  g4 \clef tenor g'2 f'!4~ | % 55
+  \clef bass g4 \clef tenor g'2 f'!4~ | % 55
   f'4 es'2 d'4 | % 56
-  \clef bass
-  c'2 f | % 57
+  \clef tenor c'2 f \clef bass | % 57
   \clef bass bes,8 c16 d es f g a bes4 as | % 58
   g1 | % 59
   % p. 043 system 2

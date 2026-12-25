@@ -199,15 +199,15 @@ clarinetti = {
   % p. 023 system 2
   R1 | % 12
   <f' d''>4_\f r <a' f''> r | % 13
-  \twoVoices { e''4 \mid r g''16 f'' e'' d'' cis'' bes'! a' g' } { g'4 s bes'2 } | % 14
-  \twoVoices { f'4 \mid r f'' \mid r } { d''4 s a' s } | % 15
+  \twoVoices { e''4 r g''16 f'' e'' d'' cis'' bes'! a' g' } { g'4 r bes'2 } | % 14
+  \twoVoices { f'4 r f'' r } { d''4 r a' r } | % 15
   % p. 024 system 1
-  \twoVoices { e''4 \mid r g''16 f'' e'' d'' cis'' bes'! a' g' } { g'4 s bes'2 } | % 16
-  \twoVoices { f'4 \mid r \mid r2 } { d''4 s s2 } | % 17
+  \twoVoices { e''4 r g''16 f'' e'' d'' cis'' bes'! a' g' } { g'4 r bes'2 } | % 16
+  \twoVoices { f'4 r r2 } { d''4 r r2 } | % 17
   R1 | % 18
-  \proof "fix" { \twoVoices { r2 g'8 b'!16 d'' f'' d'' b' g'~ } { g'8 g'4 g' g' g'8 } } | % 19
+  \twoVoices { r2 g'8 b'!16 d'' f'' d'' b' g' } { g'8 g'4 g' g' g'8 } | % 19
   % p. 024 system 2
-  \twoVoices { f'4 r g'8 b'16 d'' f'' d'' b' g' } { g'8 g'4 g' g' g'8~ } | % 20
+  \twoVoices { f'4 r g'8 b'16 d'' f'' d'' b' g' } { g'8\repeatTie g'4 g' g' g'8~ } | % 20
   \twoVoices { f'4 r r2 } { g'4 s s2 } | % 21
   <e'' g''>2_\f r | % 22
   <d'' g''>2 r | % 23
@@ -250,8 +250,7 @@ fagotti = {
   <bes g'>1\fz | % 10
   <a f'>4 r r2 | % 11
   % p. 023 system 2
-  \clef bass
-  R1 | % 12
+  \clef tenor R1 \clef bass | % 12
   \proof "regrouped" { \clef bass d'8_\f_"a 2" c'!16 bes a g f e d8 cis d d' } | % 13
   e'1 | % 14
   d'8 c'!16 bes a g f e d8 cis d d' | % 15
@@ -267,7 +266,7 @@ fagotti = {
   c2 r | % 23
   % p. 025 system 1
   c2 r | % 24
-  c,1~ | % 25
+  c,1^\ff~ | % 25
   \proof "regrouped" { c,4 r r2 } | % 26
   R1 | % 27
   % p. 025 system 2
@@ -625,7 +624,7 @@ raphaelEnglish = \lyricmode {
   \skip 1 | % 9
   \skip 1 | % 10
   \skip 1*5/8 Out8 -- ra -- geous | % 11
-  storms8 now dread -- ful16 a -- "rose,"2 | % 12
+  storms8 now dread -- ful16 a -- "rose;"2 | % 12
   \skip 1 | % 13
   \skip 1 | % 14
   \skip 1 | % 15
@@ -698,11 +697,11 @@ bassi = {
   e2 d!~ | % 4
   d2 c | % 5
   d2 r4 e_\f | % 6
-  f8 f f f f f f f | % 7
+  f8_"Allegro assai" f f f f f f f | % 7
   % p. 023 system 1
-  \proof "regrouped" { f4^"Vcll."_"C.B." des'2 bes4 } | % 8
+  \proof "regrouped" { \twoVoices { f4^"Vcll."_"C.B." des'2 bes4 } { f4 r r2 } } | % 8
   \proof "regrouped" { f8 f f f f f f f } | % 9
-  f4 des'2 bes4 | % 10
+  \twoVoices { f4 des'2 bes4 } { f4 r r2 } | % 10
   f4 r r2 | % 11
   % p. 023 system 2
   R1 | % 12
@@ -723,10 +722,10 @@ bassi = {
   c16 c c c c c c c c4 r | % 24
   <c, c>2:16^\ff_"Vcello."^"C B." <c, c>:16 | % 25
   <c, c>4 r r2 | % 26
-  \alsoDyn { \twoVoices { f'8_\p_"C.B."^"Vcello." r f' r f' r f' r } { f4 s s2 } } { s1^\p } | % 27
+  \alsoDyn { \twoVoices { f'8_\p_"C.B."^"Vcello." r f' r f' r f' r } { f4 r r2 } } { s1^\p } | % 27
   % p. 025 system 2
   <e e'>4 r r2 | % 28
-  \twoVoices { f'8 r f' r f' r f' r } { f4 s s2 } | % 29
+  \twoVoices { f'8 r f' r f' r f' r } { f4 r r2 } | % 29
   <e e'>4 r r2 | % 30
   <f f'>4 r r2 | % 31
   d1_"unis" | % 32

@@ -37,8 +37,9 @@
 % Colours: Okabe-Ito, an olive and an indigo; the letter stands over the bar, for a grey print.
 #(define compare-classes
    '(("open" "#d55e00" "O" "no trusted notes: placeholder, unread or readings differ")
-     ("proof" "#cc79a7" "P" "proof sample: a difference to the print confirmed")
+     ("proof" "#cc79a7" "P" "proof: a reported difference a fixer called real, not fixed")
      ("disputed" "#e69f00" "D" "notes disputed: a signs reader read other notes, not settled")
+     ("fixed" "#56b4e9" "F" "corrected by one proof fixer, not checked again")
      ("gate" "#0072b2" "G" "gate finding: tie without end, note outside the range")
      ("signs" "#999933" "S" "signs or text held back or applied in part")
      ("regrouped" "#009e73" "R" "the tools' notes regrouped into this bar")
@@ -103,6 +104,22 @@ shared = {
 alsoDyn =
 #(define-music-function (m d) (ly:music? ly:music?)
    #{ << #m \new Voice { #d } >> #})
+
+% a note played again (tremolo strokes) with one dot a stroke; dotArc: the dots under an arc (portato)
+#(define-markup-command (dot-row layout props n arc) (integer? boolean?)
+   (let* ((gap 0.9)
+          (w (* gap (- n 1)))
+          (dot (make-circle-stencil 0.2 0 #t))
+          (dots (apply ly:stencil-add
+                       (map (lambda (i) (ly:stencil-translate-axis dot (* i gap) X)) (iota n))))
+          (curve (if arc
+                     (make-path-stencil
+                      (list 'moveto -0.3 0.55 'curveto (* w 0.25) 1.35 (* w 0.75) 1.35 (+ w 0.3) 0.55)
+                      0.13 1 1 #f)
+                     empty-stencil)))
+     (ly:stencil-aligned-to (ly:stencil-add dots curve) X CENTER)))
+dotRow = #(define-event-function (n) (integer?) #{ ^\markup \dot-row #n ##f #})
+dotArc = #(define-event-function (n) (integer?) #{ ^\markup \dot-row #n ##t #})
 
 % a bar that only carries on what the lower voice ties into it
 lowerVoice =

@@ -30,9 +30,9 @@ raphael = {
   \withVariant { e8. e16 e8 fis g g r16 g a e } { r8 e s4 s2 } | % 3
   % p. 127 system 2
   fis4 r a r8 a | % 4
-  \withVariant { fis8. fis16 e8 fis d4 r8 a } { fis4. s8 s2 } | % 5
+  \withVariant { fis8. fis16 e8 fis d4 r8 a } { fis4. fis8 d4 s } | % 5
   \withVariant { a8 c! d b, b, r16 b g fis r8 } { s4 s8 b,4 s8 s4 } | % 6
-  \withVariant { \appoggiatura e8 d8 d16 d r4 r2 } { d4 s s2 } | % 7
+  \withVariant { \grace { e8 } d8 d16 d r4 r2 } { d4 s s2 } | % 7
 }
 
 raphaelText = \lyricmode {

@@ -82,7 +82,7 @@ flauti = {
   d''1_\pp^"a 2." | % 1
   e''1 | % 2
   fis''1 | % 3
-  g''1_"cresc." | % 4
+  << { g''1 } { s2 s_"cresc." } >> | % 4
   a''1 | % 5
   b''1 | % 6
   cis'''1 | % 7
@@ -181,8 +181,7 @@ fagotti = {
   \twoVoices { d'4 dis'( e'_"cresc." fis') } { R1 } | % 6
   \twoVoices { g'2( fis'4 e') } { R1 } | % 7
   \twoVoices { d'!4.( cis'8) b4 a } { R1 } | % 8
-  \clef bass
-  \twoVoices { g2( a) } { R1 } | % 9
+  \twoVoices { \clef tenor g2( a) } { R1 } \clef bass | % 9
   \clef bass d'2._\ff^"a 2." cis'4 | % 10
   % p. 068 system 1
   b2 e4 e | % 11
@@ -569,7 +568,7 @@ viola = {
   r8 r16 f' f'4 r2 | % 46
   r8 r16 c'-. c'4-. r2 | % 47
   R1 | % 48
-  r4 c''-. e'-. r | % 49
+  r4 c''-. e'-._"b?" r | % 49
   R1 | % 50
 }
 
@@ -619,7 +618,7 @@ uriel = {
   g'2 r | % 36
   r2 r4 e'^"Recit." | % 37
   a'4. a'8 a'4 cis''! | % 38
-  \appoggiatura b'8 a'4. a'8 a'4 r | % 39
+  \grace { b'8 } a'4. a'8 a'4 r | % 39
   a'4 a'8 b' cis''4. e''8 | % 40
   e''4. g'8 g'4. a'8 | % 41
   fis'4 r r2 | % 42
@@ -745,10 +744,10 @@ bassi = {
   % p. 067 system 4
   R1 | % 1
   R1 | % 2
-  d'1_\pp^"Violonc." | % 3
+  \twoVoices { d'1_\pp^"Violonc." } { R1 } | % 3
   <e e'>1_\p_"Basso." | % 4
   d1^"unis." | % 5
-  g,1_"cresc." | % 6
+  << { g,1 } { s2 s_"cresc." } >> | % 6
   fis,2. <e, e>4_"Vcl."^"CB." | % 7
   <d, d>4_\f d8 cis b,4 a, | % 8
   g,2 a, | % 9
@@ -797,7 +796,7 @@ bassi = {
   r8 r16 e e4 r2 | % 47
   R1 | % 48
   r4 f-. fis-. r | % 49
-  R1 | % 50
+  r2 r4 s | % 50
 }
 
 \bookpart {

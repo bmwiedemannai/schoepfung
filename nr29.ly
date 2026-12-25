@@ -146,24 +146,24 @@ flautiB = {
   % p. 174 system 1
   R2.\fermata | % 1
   \twoVoices { gis''4_\p( fis''\< dis''\!) } { e''4( dis'' b') } | % 2
-  \twoVoices { e''4~ e''16 \mid r e''4 e''8 } { cis''4~ cis''16 s d''8( cis'' gis') } | % 3
+  \twoVoices { e''4~ e''16 r e''4 e''8 } { cis''4~ cis''16 r d''8( cis'' gis') } | % 3
   \twoVoices { e''4~ e''16( b' b'' gis'' e''8) b' } { a'4( gis'4.) gis'8 } | % 4
-  \twoVoices { cis''8( dis''\> e''\!) \mid r r b' } { fis'8( b' e') s gis'8.( e'16) } | % 5
+  \twoVoices { cis''8( dis''\> e''\!) r r b' } { fis'8( b' e') r gis'8.( e'16) } | % 5
   \twoVoices { cis''4( b') dis''8( e'') } { a'4\fz( gis') fis'8( e') } | % 6
   % p. 174 system 2
-  \twoVoices { \acciaccatura e''8 gis''8..\>( fis''64 e'' dis''8\!) \mid r \mid r4 } { b'4\fz~ b'8 s s4 } | % 7
+  \twoVoices { \acciaccatura e''8 gis''8..\>( fis''64 e'' dis''8\!) r r4 } { b'4\fz~ b'8 r r4 } | % 7
   \twoVoices { gis''4( fis'' dis'') } { e''4( dis'' b'8) dis' } | % 8
   \twoVoices { e''4~ e''16-. r e''4_\p e''8 } { e'4\fz r8 b'( cis'' d'') } | % 9
   \twoVoices { e''4~ e''16( b' b'' gis'' e''8) e''~ } { cis''4 r b' } | % 10
-  \twoVoices { e''8( dis''! e''-.) \mid r r b' } { cis''8\fz( dis''! e'') s r4 } | % 11
+  \twoVoices { e''8( dis''! e''-.) r r b' } { cis''8\fz( dis''! e''-.) r r4 } | % 11
   \twoVoices { cis''4( b'8) d''( cis'' b') } { r4 r8 b'( a' gis') } | % 12
   \twoVoices { a'4 r8 eis''( fis'' cis'') } { fis'4 cis''8( b' a' cis'') } | % 13
   % p. 175 system 1
-  \twoVoices { b'4 \mid r \mid r } { fis'4 s s } | % 14
-  \twoVoices { fis''8..( gis''64 e'' dis''16-.) r dis''-. r e''-. r fis''-. r } { a'8..\fz( b'64 gis' fis'8) r r4 } | % 15
-  \twoVoices { gis''8..( a''64 fis'' e''16-.) r e''-. r fis''-. r gis''-. r } { b'8..\fz( cis''64 a' gis'8) r r4 } | % 16
-  \twoVoices { eis''4( fis''8) \mid r \mid r4 } { gis''4( a''8) s s4 } | % 17
-  \twoVoices { dis''4( e''!8) \mid r \mid r4 } { fis''4( gis''8) s s4 } | % 18
+  \twoVoices { b'4 r r } { fis'4 r r } | % 14
+  \twoVoices { fis''8..( gis''64 e'' dis''16-.) r dis''-.^\p r e''-. r fis''-. r } { a'8..\fz( b'64 gis' fis'8) r r4 } | % 15
+  \twoVoices { gis''8..( a''64 fis'' e''16-.) r e''-.^\p r fis''-. r gis''-. r } { b'8..\fz( cis''64 a' gis'8) r r4 } | % 16
+  \twoVoices { eis''4( fis''8) r r4 } { gis''4( a''8) r r4 } | % 17
+  \twoVoices { dis''4( e''!8) r r4 } { fis''4( gis''8) r r4 } | % 18
   R2. | % 19
   % p. 175 system 2
   R2. | % 20
@@ -175,9 +175,9 @@ flautiB = {
   \absent 2.*5 | % 25-29
   % p. 176 system 2
   \twoVoices { gis''4( fis''\< dis''\!) } { e''4( dis'' b') } | % 30
-  \twoVoices { e''4~ e''16 \mid r e''4_\p e''8 } { cis''4\fz~ cis''16 s d''8( cis'' gis') } | % 31
+  \twoVoices { e''4~ e''16 r e''4_\p e''8 } { cis''4\fz~ cis''16 r d''8( cis'' gis') } | % 31
   \twoVoices { e''4~ e''16( b' b'' gis'' e''8) e''~ } { a'4( gis'4.\fz) gis'8 } | % 32
-  \twoVoices { e''8\>( dis''\! e'') \mid r \mid r4 } { fis'8( b' e') s s4 } | % 33
+  \twoVoices { e''8\>( dis''\! e'') r r4 } { fis'8( b' e') r r4 } | % 33
   << { R2. } { s2^"tacent." s4 } >> | % 34
   R2. | % 35
   % p. 176 system 3
@@ -230,7 +230,7 @@ oboi = {
   \absent 2.*6 | % 43-48
   % p. 177 system 2
   << { R2.\fermata } { s2^"Oboi." s4 } >> | % 49
-  r8 <fis' d''>_\p( <d''! fis''> <fis'' a''>) \acciaccatura fis''8 \acciaccatura a''8 <e'' g''>16( <d'' fis''> <e'' g''> <cis'' e''>) | % 50
+  r8 <fis' d''>_\p( <d''! fis''> <fis'' a''>) \acciaccatura { <fis'' a''>8 } <e'' g''>16( <d'' fis''> <e'' g''> <cis'' e''>) | % 50
   <d'' fis''>4 r^"tacent." r | % 51
   \proof "regrouped" { R2. } | % 52
   \proof "regrouped" { R2. } | % 53
@@ -277,10 +277,9 @@ fagotti = {
   \absent 2.*7 | % 36-42
   % p. 177 system 1
   R2. | % 43
-  \clef tenor
-  R2. | % 44
-  \twoVoices { \mid r8 \clef tenor a_\p( cis' e') \acciaccatura e'8 d'16( cis' d' b) } { s8 a a( cis') \acciaccatura cis'8 b16( a b gis) } | % 45
-  \proof "reread" { <dis fis>4 r r } | % 46
+  R2. \clef tenor | % 44
+  \twoVoices { r8 \clef tenor a_\p( cis' e') \acciaccatura e'8 d'16( cis' d' b) } { r8 a a( cis') \acciaccatura cis'8 b16( a b gis) } | % 45
+  \twoVoices { cis'4 r^"tacent." r } { a4 s s } | % 46
   R2. | % 47
   R2. | % 48
   % p. 177 system 2
@@ -304,7 +303,7 @@ corni = {
   <e' c''>4 <g' d''>2 | % 8
   \twoVoices { <c' c''>4 r8 c''_\p c'' c'' } { <c' c''>4 s8 c'' c'' c'' } | % 9
   \twoVoices { c''4 \mid r \mid r8 c'' } { c''4 s s8 c'' } | % 10
-  \twoVoices { d''8 d'' e'' \mid r \mid r4 } { d''8 g' c'' s s4 } | % 11
+  \twoVoices { d''8 d'' e'' r r4 } { d''8 g' c'' r r4 } | % 11
   R2. | % 12
   R2. | % 13
   % p. 175 system 1
@@ -330,7 +329,7 @@ corni = {
   R2. | % 38
   R2. | % 39
   r4 r8 <e' c''>^"SOLI." <e' c''> <g' d''> | % 40
-  <c'' e''>8 <e'' g''>4\fz <c'' e''>8 \acciaccatura { e''8 g''8 } <d'' f''>16( <c'' e''> <d'' f''> <g' d''>) | % 41
+  <c'' e''>8 <e'' g''>4\fz <c'' e''>8 \acciaccatura { <e'' g''>8 } <d'' f''>16( <c'' e''> <d'' f''> <g' d''>) | % 41
   <e' c''>4 r^"tacent." r | % 42
   % p. 177 system 1
   \absent 2.*6 | % 43-48
@@ -404,7 +403,7 @@ violinoPrimo = {
   fis'4 r r | % 51
   \proof "regrouped" { c''2.~ } | % 52
   \proof "regrouped" { c''2 r4 } | % 53
-  r2 r8 b'16-._\f r | % 54
+  r4 r r8. b'16-._\f | % 54
   % p. 177 system 3
   b'8-. r16 d''-. d''8-. r16 g''-. g''8-. r16 b''-. | % 55
   b''4-. r r | % 56
@@ -515,7 +514,7 @@ viola = {
   % p. 175 system 2
   b8( cis') b4( fis) | % 20
   gis4 r <fis a>( | % 21
-  gis8) r r4 <fis a>( | % 22
+  \twoVoices { gis8) r r4 a( } { s2 fis4 } | % 22
   gis16)( b) b-. b-. b( gis) gis-. gis-. gis( e) e-. e-. | % 23
   e2 r4 | % 24
   % p. 176 system 1
@@ -603,7 +602,7 @@ uriel = {
   gis'4 r r | % 30
   R2. | % 31
   R2. | % 32
-  r2 b'4 | % 33
+  r4 r b' | % 33
   e''4. b'8 a' b' | % 34
   \withVariant { gis'8 gis' r4 b' } { gis'4 s s } | % 35
   % p. 176 system 3
@@ -829,7 +828,7 @@ bassi = {
   \proof "regrouped" { fis2 r4 } | % 53
   r2 r8 r16 g-._\f | % 54
   % p. 177 system 3
-  g8-. r16 g-. g8-. r16 g-. g8-. r16 g-. | % 55
+  g8-.^"più moto" r16 g-. g8-. r16 g-. g8-. r16 g-. | % 55
   g,4 r r | % 56
   r8 r16 c c4 r | % 57
   R2. | % 58

@@ -164,10 +164,10 @@ flauti = {
   R2. | % 41
   as''4._\f~ as''8 f'' f'' | % 42
   % p. 051 system 1
-  f''16( es'' d''! es'' g'' bes'') des'''8 r4 | % 43
+  f''16( es'' d''! es'' g'' bes'') des'''8 r r | % 43
   <as'' c'''>2._\p | % 44
   <as'' bes''>4. <as'' c'''>8. <bes'' des'''>16 <g'' bes''>8 | % 45
-  <as'' c'''>4 r r | % 46
+  <as'' c'''>4 r8 r4 r8 | % 46
   R2. | % 47
   R2. | % 48
   % p. 051 system 2
@@ -238,7 +238,7 @@ clarinetti = {
   f''8.\fz( e''16 d''8) d''( e'' f'') | % 18
   \appoggiatura { e''16 f''16 } g''4\fz( e''8 c''4-.) r8 | % 19
   % p. 049 system 3
-  \twoVoices { R2.^"Cor." } { g4 s8 r4 r8 } | % 20
+  \twoVoices { R2.^"Cor." } { g4 r8 r4 r8 } | % 20
   R2. | % 21
   R2. | % 22
   R2. | % 23
@@ -256,7 +256,7 @@ clarinetti = {
   R2. | % 41
   g''2._\f~ | % 42
   % p. 051 system 1
-  g''16( f'' e'' f'' f''8) f'' r4 | % 43
+  g''16( f'' e'' f'' f''8) f'' r r | % 43
   \proof "regrouped" { R2. } | % 44
   R2. | % 45
   R2. | % 46
@@ -342,10 +342,10 @@ fagotti = {
   R2. | % 41
   des'2._\f~ | % 42
   % p. 051 system 1
-  des'8^"Fag." bes g es r4 | % 43
+  des'8 bes g es r r | % 43
   as4._\p^"I. SOLO."( f' | % 44
   des'4. es') | % 45
-  as4 r r | % 46
+  as4 r8 r4 r8 | % 46
   R2. | % 47
   R2. | % 48
   % p. 051 system 2
@@ -384,7 +384,7 @@ fagotti = {
   \twoVoices { bes8 r bes es'8.( d'16 c'8) } { R2. } | % 80
   \twoVoices { c'8( d' es') f'4.~ } { R2. } | % 81
   \twoVoices { f'16( es' g' d' es' c') d'8.( es'16 c'8) } { R2. } | % 82
-  \twoVoices { bes4 \mid r8 r4 r8 } { R2. } | % 83
+  \twoVoices { bes4 r8 r4 r8 } { R2. } | % 83
   % p. 053 system 2
   R2. | % 84
   R2.\fermata | % 85
@@ -413,7 +413,7 @@ corni = {
   R2. | % 15
   R2. | % 16
   \twoVoices { c''8^\p( g' e'') c''4 r8 } { r4 r8 c'' g' e'16 c' } | % 17
-  \proof "regrouped" { \twoVoices { R2. } { g4 s8 r4 r8 } } | % 18
+  \proof "regrouped" { \twoVoices { R2. } { g4 r8 r4 r8 } } | % 18
   \twoVoices { c''8( g' e'') c''4 r8 } { r4 r8 c'' g' e'16 c' } | % 19
   % p. 049 system 3
   \absent 2.*6 | % 20-25
@@ -443,7 +443,7 @@ corni = {
   \absent 2.*5 | % 61-65
   % p. 052 system 2
   \twoVoices { c''8^\p^"Cor."( g' e'') c''4 r8 } { r4 r8 \shared c'' g' e'16 c' } | % 66
-  \twoVoices { R2. } { g4 s8 r4 r8 } | % 67
+  \twoVoices { R2. } { g4 r8 r4 r8 } | % 67
   \twoVoices { c''8( g' e'') c''4 r8 } { r4 r8 \shared c'' g' e'16 c' } | % 68
   R2. | % 69
   R2. | % 70
@@ -451,11 +451,11 @@ corni = {
   % p. 052 system 3
   \absent 2.*5 | % 72-76
   % p. 053 system 1
-  r4. \clef bass <c, c>_\p~ | % 77
+  \clef treble r4 r8 \clef bass <c, c>4._\p~ | % 77
   <c, c>2.~ | % 78
   <c, c>2.~ | % 79
-  \proof "reread" { <a a'>2.~ } | % 80
-  \proof "reread" { <a a'>4.~ <a a'>4 r8 } | % 81
+  <c, c>2.~ | % 80
+  <c, c>4.~ <c, c>4 r8 | % 81
   R2. | % 82
   R2. | % 83
   % p. 053 system 2
@@ -478,12 +478,12 @@ violinoPrimo = {
   a'8 r r bes' r4 | % 4
   c''16.( f'32) es''8( d'') c''-. r4 | % 5
   bes'8 r bes'( c''-.) r d'' | % 6
-  es''8( c'' a') c''( bes'-.) bes' | % 7
+  es''8( c'' a') c''( bes'-.) bes'( | % 7
   % p. 049 system 1
-  a'8-. r bes'( es''-.) r d''( | % 8
+  a'8-.) r bes'( es''-.) r d''( | % 8
   c''8-.) r bes' bes'( a'-.) f'( | % 9
   bes'8-.) r bes'( c''-.) r d''( | % 10
-  es''8-.) r c'' c''( d''-.) f''-. | % 11
+  es''8-.) r c'' c''( d'') f''-. | % 11
   f''8\fz( a') a'-. bes'( d'') r | % 12
   a'4 r8 bes'4 r8 | % 13
   % p. 049 system 2
@@ -512,7 +512,7 @@ violinoPrimo = {
   f'16\fz( f'' e'' f'' es'' c'') d''4 r8\fermata | % 33
   g''4._\p~ g''4\fermata g'8 | % 34
   \appoggiatura { a'16 g'16 fis'16 } g'8 bes' d'' \appoggiatura { a''16 g''16 fis''16 } g''8 bes'' d''' | % 35
-  f'!4 r r | % 36
+  f'!4 r8 r4 r8 | % 36
   % p. 050 system 3
   r16 c'''\fz( b'' c''') a''-. f''-. c''-. a''\fz( gis'' a'') f''-. c''-. | % 37
   a'16-. f''\fz( e'' f'') c''-. a'-. f'-._\p f''( e''! f'') c''-. a'-. | % 38
@@ -521,11 +521,11 @@ violinoPrimo = {
   es''!16( bes' f'' bes' ges'' es'') des''( as' f' des'' es' c'') | % 41
   des''16_\f( f' e' f' a' des''!) f''8 f'' f'' | % 42
   % p. 051 system 1
-  f''16( es'' d''! es'' g'' bes'') des'''8 r4 | % 43
+  f''16( es'' d''! es'' g'' bes'') des'''8 r r | % 43
   r8 c''-._\p c''-. r c''-. c''-. | % 44
   r8 bes'-. bes'-. r c''16( des'') bes'8 | % 45
   c''8 es'' es'' es''_\fz( e'') e''-. | % 46
-  f''8 r r ges''_\p r4 | % 47
+  f''8 r r ges''_\p r r | % 47
   f''16-. f''-. f''-. f''-. f''-. f''-. f'' f'' f'' f'' f'' f'' | % 48
   % p. 051 system 2
   f''16_\f_"più" f'' f'' f'' f'' f'' f'' f'' f'' f'' f'' f'' | % 49
@@ -587,9 +587,9 @@ violinoSecondo = {
   f'8 r r f' r4 | % 4
   f'8( c'' bes') a'-. r4 | % 5
   d'8 r d'( a-.) r f'( | % 6
-  g'8-.) r c''( f'-.) r f' | % 7
+  g'8-.) r c''( f'-.) r f'( | % 7
   % p. 049 system 1
-  f'8-. r f'( c''-.) r f'( | % 8
+  f'8-.) r f'( c''-.) r f'( | % 8
   g'8-.) r g'( c'-.) r f'( | % 9
   d'8-.) r d'( a-.) r f'( | % 10
   g'8-.) r a' a'( bes'-.) r | % 11
@@ -620,7 +620,7 @@ violinoSecondo = {
   f'8 r g' f'( g' e') | % 32
   f'4.\fz~ f'4 r8\fermata | % 33
   d''4._\p~ d''4\fermata r8 | % 34
-  d'4 r r | % 35
+  d'4 r8 r4 r8 | % 35
   a4( as8) g4. | % 36
   % p. 050 system 3
   a8\fz <a f'> <a f'> <a f'> <a f'> <a f'> | % 37
@@ -630,11 +630,11 @@ violinoSecondo = {
   bes'8( as' ges') f'4( ges'!16 es') | % 41
   f'4 r8 des''_\f des'' des'' | % 42
   % p. 051 system 1
-  <es'! des''>4.~ <es' des''>8-. r4 | % 43
+  <es'! des''>4.~ <es' des''>8-. r r | % 43
   r8 es'-._\p es'-. r as'-. as'-. | % 44
   r8 as'-. as'-. r as'16( bes') g'8 | % 45
   as'8 c'' c'' bes'4._\fz( | % 46
-  a'!8) r r a'_\p r4 | % 47
+  a'!8) r r a'_\p r r | % 47
   bes'16-. bes'-. des''-. des''-. bes'-. bes'-. c'' c'' es'' es'' c'' c'' | % 48
   % p. 051 system 2
   des''16_\f_"più" des'' des'' des'' des'' des'' des'' des'' des'' des'' des'' des'' | % 49
@@ -696,9 +696,9 @@ viola = {
   es'8 r r d' r4 | % 4
   a4( bes8) f4 r8 | % 5
   f'8 r f'( a'-.) r bes'( | % 6
-  c''8-.) r c'' a'( bes') d' | % 7
+  c''8-.) r c'' a'( bes') d'( | % 7
   % p. 049 system 1
-  es'8-. r d'( a-.) r bes( | % 8
+  es'8-.) r d'( a-.) r bes( | % 8
   es'8-.) r e'( f'-.) r4 | % 9
   f'8 r f'( a'-.) r bes'( | % 10
   c''8-.) r f'~ f'-. r4 | % 11
@@ -739,11 +739,11 @@ viola = {
   ges8( f es) as4.~ | % 41
   as4 r8 r16 des'_\f( c' des' bes as) | % 42
   % p. 051 system 1
-  g!8 bes' bes' bes' r4 | % 43
+  g!8 bes' bes' bes' r r | % 43
   R2. | % 44
   R2. | % 45
-  r2 des'8_\fz( bes) | % 46
-  c'8 r r c'_\p r4 | % 47
+  r4 r8 r des'_\fz( bes) | % 46
+  c'8 r r c'_\p r r | % 47
   des'16-. des'-. bes-. bes-. des'-. des'-. es' es' c' c' a! a | % 48
   % p. 051 system 2
   bes16_\f_"più" bes' bes' bes' bes' bes' bes' bes' bes' bes' bes' bes' | % 49
@@ -776,7 +776,7 @@ viola = {
   f'8 f' f' f'4. | % 72
   c'4 r8 c'4 r8 | % 73
   bes8-. bes-. r es-. es-. r | % 74
-  bes8-. bes-. r4 r8 d' | % 75
+  bes8-. bes-. r r4 d'8 | % 75
   es'8( f' g') d'4 r8 | % 76
   % p. 053 system 1
   r2 f'8-. f'-. | % 77
@@ -826,9 +826,9 @@ gabriel = {
   f''8[( e'')] d'' d''[( c'')] b' | % 22
   b'4.( c''8) r c'' | % 23
   f''4.~ f''8[( d'')] bes' | % 24
-  \proof "fix" { a'8[( bes')] g' f'16[ a'8 c'' e''16]~ } | % 25
+  a'8[( bes')] g' f'16[ a'8 c'' e''16] | % 25
   % p. 050 system 1
-  e''16 f''8 e''16 d'' c'' bes'8~ bes'32 c'' a' bes' g' a' f' g' | % 26
+  e''16\repeatTie f''8 e''16 d'' c'' bes'8~ bes'32 c'' a' bes' g' a' f' g' | % 26
   e'8 r16 g'32 a' \appoggiatura c''16 bes'16 a'32 g' f'16 a'8 c'' e''16~ | % 27
   e''16 f''8 a''32 g'' f'' e'' d'' c'' bes'8 r16 d''32 c'' bes' a' g' f' | % 28
   e'8 r16 g'32 a' bes' c'' bes' c'' bes'8 a' r | % 29
@@ -848,10 +848,10 @@ gabriel = {
   es''8[( f'')] ges''16[( es'')] des''8.[( es''16)] c''8 | % 41
   des''4 r r | % 42
   % p. 051 system 1
-  r2 r8 es'' | % 43
+  r4 r8 r4 es''8 | % 43
   es''8[( c'')] as' as'4 as'8 | % 44
   f''4 des''16[( bes')] as'8.[( bes'16)] g'8 | % 45
-  as'4 r r8 bes' | % 46
+  as'4 r8 r4 bes'8 | % 46
   a'!8[( c'')] f'' ges''4 a'8 | % 47
   bes'4 bes'8 c''4 c''8 | % 48
   % p. 051 system 2
@@ -884,8 +884,8 @@ gabriel = {
   % p. 052 system 3
   f''4.~ f''16[( g'' as'' f'' es'' d'')] | % 72
   es''16( b' c'' d'' es'' e'') f''( fis'' g'' es'' d'' c'') | % 73
-  d''8 r16 d'' \appoggiatura es''16 d''16 c''32 d'' es''8 r16 es'' \appoggiatura f''16 es''16 d''32 es'' | % 74
-  f''8 r16 f''[ \appoggiatura g''16 f''16 es''32 f''] g''8[ es''] b' | % 75
+  d''8 r16 d'' \grace { es''16 } d''16 c''32 d'' es''8 r16 es'' \grace { f''16 } es''16 d''32 es'' | % 74
+  f''8 r16 f''[ \grace { g''16 } f''16 es''32 f''] g''8[ es''] b' | % 75
   c''8[( d'')] es''16[( c'')] bes'!4.~ | % 76
   % p. 053 system 1
   bes'8[( c'')] a' bes'4 r8 | % 77
@@ -1129,12 +1129,12 @@ bassi = {
   c4 r8 f4 r8 | % 29
   R2. | % 30
   % p. 050 system 2
-  r4 c8 f4( a8) | % 31
+  r8 r c f4( a8) | % 31
   bes4 r8 c'4 c8 | % 32
   a,4.\fz( bes,4) r8\fermata | % 33
   bes,4._\p~ bes,4\fermata r8 | % 34
-  bes,4 r r | % 35
-  c4. r | % 36
+  bes,4 r8 r4 r8 | % 35
+  c4. r4 r8 | % 36
   % p. 050 system 3
   f,8-._\f a,-. c-. f-. a-. c'-. | % 37
   f'16-. f'\fz( e' f') c'-. a-. f8 r4 | % 38
@@ -1143,11 +1143,11 @@ bassi = {
   ges8( f es) as4. | % 41
   des4 r8 r16 des'_\f( c' des' bes as) | % 42
   % p. 051 system 1
-  g!4.~ g8 r4 | % 43
+  g!4.~ g8 r r | % 43
   as,4-._\p r8 f4-. r8 | % 44
   des4-. r8 es4-. r8 | % 45
   as4.( ges\fz) | % 46
-  f8 r r es_\p r4 | % 47
+  f8 r r es_\p r r | % 47
   des4 r8 a,!4 r8 | % 48
   % p. 051 system 2
   \proof "regrouped" { bes,8_\f_"più" des f bes des' bes } | % 49
@@ -1183,7 +1183,7 @@ bassi = {
   d8 d r es4( f8) | % 75
   es8( d c) f4.~ | % 76
   % p. 053 system 1
-  f4. bes,4 r8 | % 77
+  f4.\repeatTie bes,4 r8 | % 77
   bes,4 r8 bes,4 r8 | % 78
   bes,4 r8 bes,4 r8 | % 79
   bes,4 r8 bes,4 r8 | % 80

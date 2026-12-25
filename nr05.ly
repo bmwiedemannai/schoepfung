@@ -43,7 +43,7 @@ raphael = {
   % p. 037 system 3
   g4. a8 bes f r4 | % 6
   \withVariant { r4 c'8 g e e16 e e8 f } { s2 s8 e s4 } | % 7
-  \withVariant { g4 \appoggiatura bes8 a8 a r4 f8 g } { s4 a s2 } | % 8
+  \withVariant { g4 \grace { bes8 } a8 a r4 f8 g } { s4 a s2 } | % 8
   % p. 037 system 4
   \withVariant { a8 a16 g a8 a c'4 a8 f } { a16 a s8 s4 s2 } | % 9
   bes4 r bes f | % 10
@@ -95,7 +95,7 @@ cembalo = {
   <c' g' c''>1~ | % 7
   \proof "none" { R1 } | % 8
   % p. 037 system 4
-  <c' f' a'>4 <c' f' a'>2. | % 9
+  <c' f' a'>4\repeatTie <c' f' a'>2. | % 9
   <bes f' bes'>1 | % 10
   <bes es' g'>2 r4 <a c' f'> | % 11
   <bes d' f'>4 r r2 | % 12
@@ -117,7 +117,7 @@ bassi = {
   % p. 037 system 4
   f4 es2. | % 9
   d1 | % 10
-  \proof "reread" { es2 r } | % 11
+  es2 r4 f | % 11
   \proof "none" { R1 } | % 12
 }
 

@@ -62,13 +62,13 @@ viola = {
   e'8 e'( f' g') c'( f'16 g' a'8 g') | % 11
   % p. 104 system 1
   fis'4( g'8 a') bes'( g'4 fis'!8) | % 12
-  \proof "reread" { g'8 d' g'4 g'8 a'16. bes'32 a'8 g' } | % 13
+  g'8 d' g'4~ g'8 a'16.( bes'32 a'8 g') | % 13
   f'8( a' f' d') cis'4.( e'8) | % 14
   f'8( e' d'4) cis'8( e'4 a8) | % 15
   f'8( a d' f') g'( e' c'! e') | % 16
   % p. 104 system 2
   f'8( g' a' g') fis'4( g'8 a') | % 17
-  b'8.( a'16 g'8^"(divisi)" d') g'4( f') | % 18
+  b'8.( a'16 g'8 d') g'4( f') | % 18
   bes'2\fz r4 e' | % 19
   a'2.\fermata r8 d' | % 20
   d'2 cis' | % 21
@@ -92,13 +92,13 @@ violaB = {
   c'4. bes8 a( g f a) | % 10
   c'8 c'4( bes8) a c'4( cis'8) | % 11
   % p. 104 system 1
-  d'8( a d' c'!) bes4( es'8 d') | % 12
+  d'8( a d' c'!) bes4( es'8 d'-.) | % 12
   d'4~ d'16 f'( e'! d') cis'2 | % 13
   d'8( e' f' bes) a( cis' e' a)~ | % 14
   a8( e f d) e4.( cis8) | % 15
   d2 e4.( c'!8)~ | % 16
   % p. 104 system 2
-  c'8 e'( f' g') a'( d'4) d'8~ | % 17
+  c'8\repeatTie e'( f' g') a'( d'4) d'8~ | % 17
   d'8.( c'16 bes8 a) a2 | % 18
   cis'2\fz r4 e' | % 19
   d'2.\fermata r8 a | % 20
@@ -221,7 +221,7 @@ violoncello = {
   d'8 f16( g a8 f) bes8.( a16 g8 f) | % 8
   e8( g a bes) c'( e f a) | % 9
   c'4. e'8 f'( c' a f) | % 10
-  c'8 c'4 bes8 a c'4 cis'8 | % 11
+  c'8 c'4( bes8) a c'4( cis'8) | % 11
   % p. 104 system 1
   d'4.( c'!8) bes4( a) | % 12
   bes8 g16.( a32 bes4)~ bes8 a16.( g32 f8 e) | % 13
@@ -281,7 +281,7 @@ contrabasso = {
   <d, d>8-. <f, f>16( <e, e>) <f, f>8-. <bes, bes>-. <g, g>( <e, e> <a, a> <g, g>) | % 7
   % p. 103 system 3
   <f, f>8-. <d, d>16( <e, e> <f, f>8 <d, d>) <g, g>( <a, a> <bes, bes> <b, b> | % 8
-  <c c'>8) <bes, bes>( <a, a> <g, g>) <f, f> <c c'>( <a, a> <f, f>) | % 9
+  <c c'>8) <bes, bes>( <a, a> <g, g> <f, f>) <c c'>( <a, a> <f, f>) | % 9
   <e, e>8-. <g, g>( <e, e> <c, c> <f, f>) c( a, f,) | % 10
   c8 c d e f a16 g f8 es | % 11
   % p. 104 system 1

@@ -104,12 +104,12 @@ flauti = {
   % p. 055 system 1
   \twoVoices { <fis'' a''>4. <g'' b''>8 <fis'' a''>4. d'''8 } { <fis'' a''>4. <g'' b''>8 <fis'' a''>4. d''8 } | % 4
   \twoVoices { d'''8 r d'''^"a 2." r d''' g''4\fz fis''8 } { d'''8 s d''' s d''' g''4 fis''8 } | % 5
-  \twoVoices { e''8.\trill( d''32 e'') fis''8 d'' cis''4 \mid r8 d''' } { e''8. d''32 e'' fis''8 d'' cis''4 s8 fis'' } | % 6
-  \twoVoices { cis'''8 a'16 a' a'8 a' a'4 \mid r8 d''' } { e''8 a'16 a' a'8 a' a'4 s8 fis'' } | % 7
-  \twoVoices { cis'''8 a'16 a' a'8 a' a'4 \mid r8 d''' } { e''8 a'16 a' a'8 a' a'4 s8 fis'' } | % 8
+  \twoVoices { e''8.\trill( d''32 e'') fis''8 d'' cis''4 r8 d''' } { e''8. d''32 e'' fis''8 d'' cis''4 r8 fis'' } | % 6
+  \twoVoices { cis'''8 a'16 a' a'8 a' a'4 r8 d''' } { e''8 a'16 a' a'8 a' a'4 r8 fis'' } | % 7
+  \twoVoices { cis'''8 a'16 a' a'8 a' a'4 r8 d''' } { e''8 a'16 a' a'8 a' a'4 r8 fis'' } | % 8
   % p. 056 system 1
   \twoVoices { cis'''4( d''' cis''' d''') } { e''4( fis'' e'' fis'') } | % 9
-  \twoVoices { cis'''8-. d'''-. cis'''-. d'''-. cis'''4 \mid r } { e''8 fis'' e'' fis'' e''4 s } | % 10
+  \twoVoices { cis'''8-. d'''-. cis'''-. d'''-. cis'''4 r } { e''8 fis'' e'' fis'' e''4 r } | % 10
   R1 | % 11
   R1 | % 12
   R1 | % 13
@@ -175,13 +175,13 @@ oboi = {
   <fis'' a''>4 r r8 <d'' fis''>16 <e'' g''> <fis'' a''>8 <g'' b''> | % 3
   % p. 055 system 1
   \twoVoices { <fis'' a''>4. <g'' b''>8 <fis'' a''>4. d''8 } { <fis'' a''>4. <g'' b''>8 <fis'' a''>4. d''8 } | % 4
-  \twoVoices { e''8 \mid r fis'' \mid r g''4.\fz fis''8 } { d''8 s c'' s b' g'4\fz a'8 } | % 5
-  \twoVoices { e''8.\trill( d''32 e'') fis''8 d'' a''4 \mid r8 fis'' } { b'2 cis''4 s8 d'' } | % 6
-  \twoVoices { e''8 a'16 a' a'8 a' a'4 \mid r8 fis'' } { cis''8 a'16 a' a'8 a' a'4 s8 d'' } | % 7
-  \twoVoices { e''8 a'16 a' a'8 a' a'4 \mid r8 fis'' } { cis''8 a'16 a' a'8 a' a'4 s8 d'' } | % 8
+  \twoVoices { e''8 r fis'' r g''4.\fz fis''8 } { d''8 r c'' r b' g'4\fz a'8 } | % 5
+  \twoVoices { e''8.\trill( d''32 e'') fis''8 d'' a''4 r8 fis'' } { b'2 cis''4 r8 d'' } | % 6
+  \twoVoices { e''8 a'16 a' a'8 a' a'4 r8 fis'' } { cis''8 a'16 a' a'8 a' a'4 r8 d'' } | % 7
+  \twoVoices { e''8 a'16 a' a'8 a' a'4 r8 fis'' } { cis''8 a'16 a' a'8 a' a'4 r8 d'' } | % 8
   % p. 056 system 1
   \twoVoices { e''4( fis'' e'' fis'') } { cis''4( d'' cis'' d'') } | % 9
-  \twoVoices { e''8-. fis''-. e''-. fis''-. e''4 \mid r } { cis''8 d'' cis'' d'' cis''4 s } | % 10
+  \twoVoices { e''8-. fis''-. e''-. fis''-. e''4 r } { cis''8 d'' cis'' d'' cis''4 r } | % 10
   R1 | % 11
   R1 | % 12
   R1 | % 13
@@ -201,20 +201,20 @@ oboi = {
   \twoVoices { R1 } { e''2 fis''4 g''~ } | % 24
   \twoVoices { R1 } { g''4 fis''8 e'' e''4 d''8 c'' } | % 25
   % p. 060 system 1
-  c''8 b'16 a' b'4 r2 | % 26
+  \twoVoices { R1 } { c''8 b'16 a' b'4 r2 } | % 26
   R1 | % 27
-  \twoVoices { \mid r4 g''2 fis''4 } { s4 b' a'2~ } | % 28
+  \twoVoices { r4 g''2 fis''4 } { r4 b' a'2~ } | % 28
   \twoVoices { e''4 a''2 g''4 } { a'2 b'~ } | % 29
   % p. 061 system 1
   \twoVoices { fis''4 b''2 a''4 } { b'2 gis''4 fis'' } | % 30
-  \twoVoices { gis''4 \mid r \mid r2 } { eis''4 s s2 } | % 31
+  \twoVoices { gis''4 r r2 } { eis''4 r r2 } | % 31
   \twoVoices { r2 r4 e''\fz~ } { R1 } | % 32
   \twoVoices { e''4 cis''8 a' fis''4 fis''8 fis'' } { R1 } | % 33
   % p. 062 system 1
   \twoVoices { gis'4 a'8 b'16 cis'' d''4 d''8 d'' } { R1 } | % 34
   \twoVoices { cis''4 r r2 } { R1 } | % 35
-  \twoVoices { fis''4 \mid r8 fis'' g''4( e'') } { d''4 s8 d'' cis''4. e''8 } | % 36
-  \twoVoices { fis''4 \mid r \mid r2 } { d''4 s s2 } | % 37
+  \twoVoices { fis''4 r8 fis'' g''4( e'') } { d''4 r8 d'' cis''4. e''8 } | % 36
+  \twoVoices { fis''4 r r2 } { d''4 r r2 } | % 37
   % p. 063 system 1
   \absent 1*3 | % 38-40
   % p. 063 system 2
@@ -230,13 +230,13 @@ oboi = {
   \twoVoices { fis''4( a'' d'' fis'') } { fis''4 e'' d'' cis'' } | % 48
   \twoVoices { b'4( d'' g' b') } { b'4 a' g' b' } | % 49
   \twoVoices { a'4. g''8 fis''4. e''16 d'' } { e'4 e'' fis'' r } | % 50
-  \twoVoices { cis''4. e''8 fis''4 \mid r8 d''~ } { r2 r4 s8 d''~ } | % 51
+  \twoVoices { cis''4. e''8 fis''4 r8 d''~ } { r2 r4 r8 d''~ } | % 51
   % p. 066 system 1
   \twoVoices { d''8 e''4 fis'' g'' a''16 g'' } { d''8 e''4 fis'' g'' a''16 g'' } | % 52
   \twoVoices { fis''2 e'' } { fis''4 d''2 cis''4 } | % 53
   \twoVoices { fis''2 e'' } { d''4 d''2 cis''4 } | % 54
-  \twoVoices { fis''8 \mid r fis'' \mid r e'' \mid r e'' \mid r } { d''8 s d'' s d'' s cis'' s } | % 55
-  \twoVoices { fis''4 \mid r \mid r2 } { d''4 s s2 } | % 56
+  \twoVoices { fis''8 r fis'' r e'' r e'' r } { d''8 r d'' r d'' r cis'' r } | % 55
+  \twoVoices { fis''4 r r2 } { d''4 r r2 } | % 56
 }
 
 fagotti = {
@@ -321,12 +321,12 @@ corni = {
   % p. 055 system 1
   <c' c''>4 r <c' c''> r | % 4
   <c' c''>2 r | % 5
-  \twoVoices { \mid r2 d''4 \mid r8 e'' } { s2 g'4 s8 c'' } | % 6
-  \twoVoices { d''8 g'16 g' g'8 g' g'4 \mid r8 e'' } { g'8 g'16 g' g'8 g' g'4 s8 c'' } | % 7
-  \twoVoices { d''8 g'16 g' g'8 g' g'4 \mid r8 e'' } { g'8 g'16 g' g'8 g' g'4 s8 c'' } | % 8
+  \twoVoices { r2 d''4 r8 e'' } { r2 g'4 r8 c'' } | % 6
+  \twoVoices { d''8 g'16 g' g'8 g' g'4 r8 e'' } { g'8 g'16 g' g'8 g' g'4 r8 c'' } | % 7
+  \twoVoices { d''8 g'16 g' g'8 g' g'4 r8 e'' } { g'8 g'16 g' g'8 g' g'4 r8 c'' } | % 8
   % p. 056 system 1
   \twoVoices { d''4 e'' d'' e'' } { g'4 c'' g' c'' } | % 9
-  \twoVoices { d''8 e'' d'' e'' d''4 \mid r } { g'8 c' g' c' g'4 s } | % 10
+  \twoVoices { d''8 e'' d'' e'' d''4 r } { g'8 c' g' c' g'4 r } | % 10
   R1 | % 11
   R1 | % 12
   R1 | % 13
@@ -394,12 +394,12 @@ clarini = {
   % p. 055 system 1
   <c' c''>4 r <c' c''> r | % 4
   r2 <c' c''>4 r | % 5
-  \twoVoices { \mid r2 d''4 \mid r8 e'' } { s2 g'4 s8 c'' } | % 6
-  \twoVoices { d''8 g'16 g' g'8 g' g'4 \mid r8 e'' } { g'8 g'16 g' g'8 g' g'4 s8 c'' } | % 7
-  \twoVoices { d''8 g'16 g' g'8 g' g'4 \mid r8 e'' } { g'8 g'16 g' g'8 g' g'4 s8 c'' } | % 8
+  \twoVoices { r2 d''4 r8 e'' } { r2 g'4 r8 c'' } | % 6
+  \twoVoices { d''8 g'16 g' g'8 g' g'4 r8 e'' } { g'8 g'16 g' g'8 g' g'4 r8 c'' } | % 7
+  \twoVoices { d''8 g'16 g' g'8 g' g'4 r8 e'' } { g'8 g'16 g' g'8 g' g'4 r8 c'' } | % 8
   % p. 056 system 1
   \twoVoices { d''4 e'' d'' e'' } { g'4 c'' g' c'' } | % 9
-  \twoVoices { d''8 e'' d'' e'' d''4 \mid r } { g'8 c' g' c' g'4 s } | % 10
+  \twoVoices { d''8 e'' d'' e'' d''4 r } { g'8 c' g' c' g'4 r } | % 10
   R1 | % 11
   R1 | % 12
   R1 | % 13
@@ -540,8 +540,8 @@ tromboni = {
   \twoVoices { d'2~ d'4. a'8 } { d'1~ } | % 4
   \twoVoices { b'4 a' g'4. a'8 } { d'4 c' b4.\fz d'8 } | % 5
   \twoVoices { b'2 a' } { d'4 b8 e' a4 r } | % 6
-  \twoVoices { \mid r4 \mid r8 fis' e'4( fis') } { s4 s8 d' cis'4( d') } | % 7
-  \twoVoices { e'4 \mid r8 fis' e'4 fis'8 d' } { cis'4 s8 d' cis'4 d' } | % 8
+  \twoVoices { r4 r8 fis' e'4( fis') } { r4 r8 d' cis'4( d') } | % 7
+  \twoVoices { e'4 r8 fis' e'4 fis'8 d' } { cis'4 r8 d' cis'4 d' } | % 8
   % p. 056 system 1
   <a a'>1 | % 9
   R1 | % 10
@@ -566,7 +566,7 @@ tromboni = {
   % p. 060 system 1
   \twoVoices { a'8 g'16 fis' g'8 g' g'4 a'~ } { d'4 b8 g e'4 e'8 e' } | % 26
   \twoVoices { a'4 g'2 fis'4 } { fis4 g8 a16 b c'2~ } | % 27
-  \twoVoices { g'4 r \mid r2 } { c'4 b s2 } | % 28
+  \twoVoices { g'4 r r2 } { c'4 b r2 } | % 28
   R1 | % 29
   % p. 061 system 1
   R1 | % 30
@@ -575,7 +575,7 @@ tromboni = {
   \twoVoices { b'8 a' a'2 b'4~ } { d'8 cis' e'2 d'4~ } | % 33
   % p. 062 system 1
   \twoVoices { b'4 a'2 gis'4 } { d'4 cis' fis'8 d' b4 } | % 34
-  \twoVoices { a'4 r \mid r2 } { e'8 cis' a4 s2 } | % 35
+  \twoVoices { a'4 r r2 } { e'8 cis' a4 r2 } | % 35
   R1 | % 36
   R1 | % 37
   % p. 063 system 1
@@ -756,7 +756,7 @@ violinoSecondo = {
   r8 fis'16 a' d'' fis'' g'' b'' fis''8 r r4 | % 3
   % p. 055 system 1
   r8 fis'16 a' d'' fis'' g'' b'' fis'' d'' fis'' a'' d''' a'' fis'' d'' | % 4
-  d'8 r <d' c''> r <g d' b'>\fz g'4 a'8 | % 5
+  d'8 r <d' c''> r <g d' b'> g'4\fz a'8 | % 5
   b'4. d''8 cis''16 a'' e'' cis'' a'8 r | % 6
   r4 r8 d'' cis''8.\trill( b'32 cis'') d''8 d'' | % 7
   cis''4 r8 d'' cis''8.\trill( b'32 cis'') d''8 d'' | % 8
@@ -949,7 +949,7 @@ soprano = {
   fis''8[( d'')] b' cis''16[( dis'')] e''2 | % 39
   e''4 cis''8 a' fis''4 fis''8 fis'' | % 40
   % p. 063 system 2
-  \twoVoices { gis'4. gis'8 a'4 a'8 b'16[( cis'')] } { s4 gis'8 s s2 } | % 41
+  \withVariant { gis'4 gis'8 gis' a'4 a'8 b'16[( cis'')] } { gis'4. s8 s2 } | % 41
   \proof "regrouped" { \appoggiatura e''16 d''8[( cis''16 d'')] e''8 d'' cis''4 r } | % 42
   \proof "regrouped" { r4 r8 fis'' e''4 r } | % 43
   % p. 064 system 1
@@ -1329,7 +1329,7 @@ tenore = {
   a8[( d')] fis' d' cis'4 r | % 36
   r2 d'4 cis'8 a | % 37
   % p. 063 system 1
-  \proof "reread" { d'4 d'8 b g e' e' d' } | % 38
+  \withVariant { d'4 d'8 b g[( e')] e' d' } { s2 s8 e'4 s8 } | % 38
   d'4. a8 b[ a] g[ e'16 d'] | % 39
   cis'4 cis'8 cis' d'4 d'8 d' | % 40
   % p. 063 system 2
@@ -1392,7 +1392,7 @@ tenoreText = \lyricmode {
   \skip 4 det1*5/8 in8 | % 35
   herr4 -- li8 -- cher "Pracht."2 | % 36
   \skip 2 Denn4 er8 hat | % 37
-  \skip 1 | % 38
+  Him4 -- mel8 und Er4 -- de8 be -- | % 38
   klei1 -- | % 39
   \skip 4 "det,"8 be -- klei4 -- det8 in | % 40
   herr4 -- li8 -- cher "Pracht,"4 in | % 41
@@ -1451,7 +1451,7 @@ tenoreEnglish = \lyricmode {
   \skip 4 thed1*5/8 in8 | % 35
   sta4 -- te8 -- ly "dress."2 | % 36
   \skip 2 For4 he8 the | % 37
-  \skip 1 | % 38
+  hea4 -- vens8 and earth4. __ has8 | % 38
   clo1 -- | % 39
   \skip 4 "thed,"8 has clo4 -- thed8 in | % 40
   sta4 -- te8 -- ly "dress,"4 in | % 41
@@ -1688,8 +1688,7 @@ bassi = {
   g8.\trill( fis32 g) fis8 d b, b cis' a | % 16
   d'4 r r8 \clef tenor d^"Vcello." d' d' | % 17
   % p. 058 system 1
-  \clef bass
-  d'8.\trill( cis'32 d') cis'8 a b cis'16 d' e'8 e | % 18
+  \clef tenor d'8.\trill( cis'32 d') cis'8 a b cis'16 d' e'8 e \clef bass | % 18
   \clef bass a4^"unis." fis8 d b4 b8 b | % 19
   cis4 d8 e16 fis g8 g, g g | % 20
   fis4 g8 g e \clef tenor e^"Vcello." e' e' | % 21
@@ -1704,10 +1703,10 @@ bassi = {
   g,4 r r8 \clef tenor d^"Vcello." d' d' | % 28
   d'8.\trill( c'32 d') c'4 r8 e e' e' | % 29
   % p. 061 system 1
-  e'8.\trill( d'32 e') d'8 d' \clef bass cis'!2\fz^"unis."~ | % 30
+  \clef tenor e'8.\trill( d'32 e') d'8 d' \clef bass cis'!2\fz^"unis."~ | % 30
   cis'4 a8 fis d' d' d'8.\trill( cis'32 d') | % 31
-  \proof "reread" { g'8 g' g'8. fis'32 g' fis'8 e' dis' b } | % 32
-  \proof "reread" { e'4 e8 fis16 g a8 a, a a } | % 33
+  cis'8 cis' cis'8.\trill( b32 cis') b8 a gis e | % 32
+  a4 a,8 b,16 cis d8 d, d d | % 33
   % p. 062 system 1
   e4 fis8 fis b, cis16 d e8 e | % 34
   a,4 r r r8 a | % 35
