@@ -147,7 +147,7 @@ flauti = {
   r2 <b' b''>_\p~ | % 6
   <b' b''>2 <c'' c'''>~ | % 7
   <c'' c'''>2 \afterGrace <d'' d'''>\trill\fz { <c'' c'''>16 <d'' d'''> } | % 8
-  \appoggiatura { c''16 d''16 } \appoggiatura { c'''16 d'''16 } <es'' es'''>2 r | % 9
+  <es'' es'''>2 r | % 9
   % p. 002 system 1
   \twoVoices { r4 a''_\p( bes'') bes'' } { R1 } | % 10
   \twoVoices { bes''1\<~ } { bes'1~ } | % 11
@@ -470,7 +470,7 @@ fagotti = {
   \twoVoices { es'4.._\f\>( d'16 c'4\!) es' } { es'4.. d'16 c'4 es' } | % 45
   \twoVoices { f'4.._\f\>( es'16 d'4\!) f' } { f'4.. es'16 d'4 f' } | % 46
   \twoVoices { g'4.._\f\>( f'16 e'4\!) g' } { g'4.. f'16 e'4 g' } | % 47
-  \twoVoices { f'4_\f \mid r \clef bass f,_\ff \mid r } { f'4 s f, s } | % 48
+  \twoVoices { f'4_\f \clef bass \mid r f,_\ff \mid r } { f'4 s f, s } | % 48
   \twoVoices { g,4 r g,16^"SOLO." b,32 d f b d' f' r4 } { g,4 r r2 } | % 49
   % p. 005 system 2
   \absent 1*9 | % 50-58

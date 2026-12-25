@@ -1210,8 +1210,7 @@ fagotti = {
   <f f'>4 r | % 92
   R2 | % 93
   R2 | % 94
-  \clef bass
-  R2 | % 95
+  R2 \clef bass | % 95
   \clef bass <g bes>4 r | % 96
   \twoVoices { <g bes>4 r8 es'^"SOLO." } { <g bes>4 r } | % 97
   \twoVoices { g'4( es'8) c' } { R2 } | % 98

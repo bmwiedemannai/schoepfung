@@ -463,7 +463,7 @@ fagotti = {
   ges'2 ges'8( f') f'4 | % 70
   % p. 173 system 1
   \clef tenor ges'2 ges'8( f') f'4 | % 71
-  r8 \clef bass as as as as( g) g4 | % 72
+  \clef bass r8 as as as as( g) g4 | % 72
   r4 es8 r f r f r | % 73
   bes8 r es r f r f r | % 74
   bes,8 r f r bes r f r | % 75
