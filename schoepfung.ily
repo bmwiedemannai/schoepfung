@@ -39,6 +39,7 @@
    '(("open" "#d55e00" "O" "no trusted notes: placeholder, unread or readings differ")
      ("proof" "#cc79a7" "P" "proof: a reported difference a fixer called real, not fixed")
      ("disputed" "#e69f00" "D" "notes disputed: a signs reader read other notes, not settled")
+     ("intended" "#882255" "I" "misprint in the print: the intended reading, differs from the print on purpose")
      ("fixed" "#56b4e9" "F" "corrected by one proof fixer, not checked again")
      ("gate" "#0072b2" "G" "gate finding: tie without end, note outside the range")
      ("signs" "#999933" "S" "signs or text held back or applied in part")

@@ -31,7 +31,7 @@ raphael = {
   % p. 127 system 2
   fis4 r a r8 a | % 4
   \withVariant { fis8. fis16 e8 fis d4 r8 a } { fis4. fis8 d4 s } | % 5
-  \withVariant { a8 c! d b, b, r16 b g fis r8 } { s4 s8 b,4 s8 s4 } | % 6
+  \withVariant { a4 c!8 d b, b, r16 b g fis } { s2 b,4 s } | % 6
   \withVariant { \grace { e8 } d8 d16 d r4 r2 } { d4 s s2 } | % 7
 }
 
@@ -41,7 +41,7 @@ raphaelText = \lyricmode {
   le8. -- ben16 -- de8 Ge -- schö -- pfe8. nach16 ih -- rer | % 3
   "Art;"2 Vieh4. und8 | % 4
   krie8. -- chen16 -- des8 Ge -- "würm,"4. und8 | % 5
-  Thie8 -- re der Er -- de8. nach16 ih -- ren8. | % 6
+  Thie4 -- re8 der Er -- de8. nach16 ih -- ren | % 6
   Gat8 -- tun16 -- "gen."1*13/16 | % 7
 }
 
@@ -51,7 +51,7 @@ raphaelEnglish = \lyricmode {
   \skip 8 the8 li -- ving crea -- ture8. af16 -- ter his | % 3
   "kind;"2 cattle4. and8 | % 4
   creep4. -- ing8 "thing,"4. and8 | % 5
-  beasts8 of the earth1*5/16 af16 -- ter their8. | % 6
+  beasts4 of8 the earth1*5/16 af16 -- ter their | % 6
   "kind."1 | % 7
 }
 

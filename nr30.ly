@@ -694,7 +694,7 @@ flauti = {
   % p. 195 system 1
   \twoVoices { r4^"Fl." r8 d''' } { R2 } | % 239
   \twoVoices { fis''4.( g''8) } { R2 } | % 240
-  \twoVoices { c'''4( s8 b'') } { R2 } | % 241
+  \twoVoices { c'''4.( b''8) } { R2 } | % 241
   \twoVoices { a''8-. a''-. a''\turn( b''16 g'') } { R2 } | % 242
   \twoVoices { g''4( fis''8) r } { R2 } | % 243
   R2 | % 244
