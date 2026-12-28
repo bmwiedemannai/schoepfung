@@ -5632,17 +5632,15 @@ tenore = {
   cis'1~ | % 179
   \withVariant { cis'1 } { cis'2 cis' } | % 180
   % p. 090 system 1
-  \clef alto
-  d'!2 b' | % 181
-  b'1~ | % 182
-  \proof "fix" { b'1~ } | % 183
-  b'2 a'! | % 184
-  a'1~ | % 185
-  \proof "regrouped" { a'2 g' } | % 186
-  ges'1~ | % 187
+  b!2 g' | % 181
+  g'1~ | % 182
+  g'1~ | % 183
+  g'2 f'! | % 184
+  f'1~ | % 185
+  f'2 e' | % 186
+  es'1~ | % 187
   % p. 091 system 1
-  \clef tenor
-  es'2\repeatTie c' | % 188
+  es'2 c' | % 188
   e'!2. e'4 | % 189
   d'2. d'4 | % 190
   e'2 e' | % 191
