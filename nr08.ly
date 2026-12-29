@@ -702,7 +702,7 @@ viola = {
   es'8-.) r d'( a-.) r bes( | % 8
   es'8-.) r e'( f'-.) r4 | % 9
   f'8 r f'( a'-.) r bes'( | % 10
-  c''8-.) r f'~ f'-. r4 | % 11
+  c''8-.) r f'( f'-.) r4 | % 11
   es'4 r8 d'4 r8 | % 12
   c'4 r8 d'4 r8 | % 13
   % p. 049 system 2
