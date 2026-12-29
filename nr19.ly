@@ -369,7 +369,10 @@ corni = {
   % p. 113 system 1
   \absent 1*3 | % 4-6
   % p. 113 system 2
-  \absent 1*4 | % 7-10
+  R1 | % 7
+  R1 | % 8
+  <e' c''>4_\p r r2 | % 9
+  <e' c''>4 r r2 | % 10
   % p. 114 system 1
   <c' c''>4^"Corni." r r2 | % 11
   R1 | % 12
@@ -450,13 +453,8 @@ clarini = {
   % p. 113 system 1
   \absent 1*3 | % 4-6
   % p. 113 system 2
-  \transposition a
-  R1 | % 7
-  R1 | % 8
-  <e' c''>4_\p r r2 | % 9
-  <e' c''>4 r r2 | % 10
+  \absent 1*4 | % 7-10
   % p. 114 system 1
-  \transposition d'
   R1 | % 11
   R1 | % 12
   \twoVoices { g'4_\f r r2 } { g'4 s s2 } | % 13

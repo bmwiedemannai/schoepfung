@@ -587,7 +587,8 @@ flauti = {
   \absent 2*8 | % 121-128
   % p. 188 system 2
   \twoVoices { f''16-._\p^"Fl. I." bes''-. d'''-. bes''-. f''-. bes''-. f''-. bes''-. } { R2 } | % 129
-  \twoVoices { g''16-. bes''-. e'''-. bes''-. g''-. bes''-. g''-. bes''-. } { R2 } | % 130
+  % Peters prints no flat before e'''
+  \twoVoices { g''16-. bes''-. es'''-. bes''-. g''-. bes''-. g''-. bes''-. } { R2 } | % 130
   \twoVoices { a''16-. c'''-. es'''-. c'''-. a''-. f''-. a''-. c'''-. } { R2 } | % 131
   \twoVoices { f''16-. bes''-. d'''-. bes''-. f''-. bes''-. f''-. bes''-. } { R2 } | % 132
   \twoVoices { a''16-. c'''-. es'''-. c'''-. a''-. f''-. a''-. c'''-. } { R2 } | % 133

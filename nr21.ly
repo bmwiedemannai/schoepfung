@@ -348,7 +348,8 @@ violinoSecondo = {
   % p. 127 system 3
   bes4. c'16 d' es'8 f' g' a' | % 1
   bes'8 r <f' c''> r <f' d''> r <c'' a''> r | % 2
-  <d' bes' b''>8 r r4 r d'_\p~ | % 3
+  % Peters prints the flat only before b', not before b''
+  <d' bes' bes''>8 r r4 r d'_\p~ | % 3
   d'1 | % 4
   % p. 127 system 4
   es'1^"Viol. II."~ | % 5

@@ -519,7 +519,8 @@ violinoPrimo = {
   bes'16( f'' e'' f'' des'' bes') a'( f'' e''! f'' c'' a') | % 39
   bes'16( f'' e'' f'' des'' bes') a'( f'' c'' a' bes' des''!) | % 40
   es''!16( bes' f'' bes' ges'' es'') des''( as' f' des'' es' c'') | % 41
-  des''16_\f( f' e' f' a' des''!) f''8 f'' f'' | % 42
+  % Peters prints no flat before a'
+  des''16_\f( f' e' f' as' des''!) f''8 f'' f'' | % 42
   % p. 051 system 1
   f''16( es'' d''! es'' g'' bes'') des'''8 r r | % 43
   r8 c''-._\p c''-. r c''-. c''-. | % 44

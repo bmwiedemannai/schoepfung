@@ -39,6 +39,7 @@ uriel = {
   \withVariant { bes'8 g'16 a' bes'8 c'' a' a' r a' } { bes'8. s16 s8 c''16 g' a'4 r } | % 4
   \withVariant { cis''4 cis''8 e'' e''4 g'8 a' } { s2 e''8 g' s4 } | % 5
   \withVariant { f'8 f' r4 a' a'8 a' } { f'4 s s2 } | % 6
+  % Peters prints a dot after the eighth rest
   \withVariant { d''8 d'' r d'' d''8. a'16 a'8 b' } { d''4 s d'' s } | % 7
   % p. 067 system 3
   \withVariant { c''8 c'' r c''16 e'' c''8 c'' c''8. b'16 } { s2 c''4 s } | % 8
