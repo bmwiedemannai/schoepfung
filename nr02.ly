@@ -3866,7 +3866,8 @@ bassi = {
   as,8 as, as, as, g, g, g, g, | % 60
   f,8 f, f, f, <es, es>_"Vcello."^"CB." <es, es> <es, es> <es, es> | % 61
   % p. 012 system 1
-  <d, d>8 <d, d> <d, d> <d, d> <c, cis> <c, cis> <c, cis> <c, cis> | % 62
+  % Peters prints the natural only before the lower c
+  <d, d>8 <d, d> <d, d> <d, d> <c, c> <c, c> <c, c> <c, c> | % 62
   f,8 f, f, f, fis, fis, fis, fis, | % 63
   g,4 r r2 | % 64
   \twoVoices { b2_"C B."^"Vcello."( c'4 es') } { g,2 r } | % 65

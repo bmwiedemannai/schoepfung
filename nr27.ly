@@ -156,7 +156,8 @@ flauti = {
   bes''8 f''( a'' bes'') es'''8.( a''16) | % 25
   % p. 154 system 2
   bes''16( f'' d'' f'' bes'' f'' d''' bes'' es''' d''' es''' a'') | % 26
-  bes''8.( c'''16 d'''4) r | % 27
+  % Peters prints d''' as a quarter
+  bes''8.( c'''16 d'''8) r r4 | % 27
   R2. | % 28
   R2. | % 29
   R2. | % 30
@@ -322,9 +323,9 @@ clarinetti = {
   \twoVoices { e''8.( f''16 g''4) d'' } { c''8.( d''16 e''8) r r4 } | % 29
   \twoVoices { e''4. e''8_\p( d'' e'') } { cis''4.\fz cis''8( d'' e'') } | % 30
   \twoVoices { e''4( f''8) f''( e'' d'') } { cis''4( d''8) r r4 } | % 31
-  \twoVoices { c''!4.( b'8 c''4)( } { R2. } | % 32
+  \twoVoices { c''!4.( b'8 c''4)~ } { R2. } | % 32
   % p. 155 system 1
-  \twoVoices { c''8^"Clar.") cis''( d'' e'' f'' e''16 d'') } { R2. } | % 33
+  \twoVoices { c''8^"Clar." cis''( d'' e'' f'' e''16 d'') } { R2. } | % 33
   \twoVoices { c''!8( e''4) e''8( d'' b') } { R2. } | % 34
   \twoVoices { c''4 r r } { R2. } | % 35
   R2. | % 36

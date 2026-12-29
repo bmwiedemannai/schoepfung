@@ -356,9 +356,9 @@ clarinetti = {
   \twoVoices { r2 f''4..^\p( g''16 } { R1 } | % 35
   \proof "regrouped" { \twoVoices { as''4-.) r f''4..( g''16 } { R1 } } | % 36
   \twoVoices { as''4-.) r f''4..( es''16 } { R1 } | % 37
-  \twoVoices { d''1)( } { R1 } | % 38
+  \twoVoices { d''1)~ } { R1 } | % 38
   % p. 004 system 2
-  \twoVoices { d''2._\p\<) cis''4\! } { f''2 e'' } | % 39
+  \twoVoices { d''2._\p\< cis''4\! } { f''2 e'' } | % 39
   \twoVoices { \tuplet 6/4 { d''16_\f d'' d'' d'' d'' d'' } d''8 \mid r \mid r2 } { \tuplet 6/4 { d''16 d'' d'' d'' d'' d'' } d''8 s s2 } | % 40
   R1 | % 41
   R1 | % 42
@@ -1163,7 +1163,8 @@ viola = {
   \proof "regrouped" { r2 f'4^"pizz." r } | % 84
   \proof "regrouped" { R1 } | % 85
   <g e'>8_\ff^"senza Sordino."_"arco" <g e'> <g e'> <g e'> <g e'> <g e'> <g e'> <g e'> | % 86
-  <g es'>8 <g es'> <g es'> <g es'> <g es'> <g es'> <g es'> <g es'> | % 87
+  % Peters prints no natural before e (e flat by the key)
+  <g e'>8 <g e'> <g e'> <g e'> <g e'> <g e'> <g e'> <g e'> | % 87
   <g g'>2:16 <g f'>:16 | % 88
   \proof "regrouped" { <g e'>2 r } | % 89
   % p. 007 system 2

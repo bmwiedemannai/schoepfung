@@ -68,7 +68,8 @@ viola = {
   f'8( a d' f') g'( e' c'! e') | % 16
   % p. 104 system 2
   f'8( g' a' g') fis'4( g'8 a') | % 17
-  b'8.( a'16 g'8 d') g'4( f') | % 18
+  % Peters prints no flat before b
+  bes'8.( a'16 g'8 d') g'4( f') | % 18
   bes'2\fz r4 e' | % 19
   a'2.\fermata r8 d' | % 20
   d'2 cis' | % 21

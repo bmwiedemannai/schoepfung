@@ -739,7 +739,8 @@ clarini = {
   R2. | % 71
   g'8_\p g'16 g' g'4 r | % 72
   R2. | % 73
-  g'8 g'16 g' g'4 r\fermata | % 74
+  % Peters prints the last g' as a quarter
+  g'8 g'16 g' g'8 r\fermata r4 | % 74
   R2. | % 75
   R2. | % 76
   r4 r r\fermata | % 77
@@ -1066,7 +1067,8 @@ violinoSecondo = {
   d'2.:8 | % 40
   d'2.:8 | % 41
   d'2.:8 | % 42
-  d'2:8 r4 | % 43
+  % Peters prints the half without its dot
+  d'2.:8 | % 43
   c'8( a f' a bes g) | % 44
   a4 r8 c''-._\f c''-. c''-. | % 45
   c''8 d''4_\fz c''16 bes' a'( g' c'' bes'!) | % 46
@@ -1197,10 +1199,12 @@ viola = {
   a!8 a a a g( bes) | % 44
   a8_\f c'16 f' a'8 a'-. a'-. a'-. | % 45
   g'8 g' g' g' c'' c'' | % 46
-  cis''4( a'8) a'-. g'-. f'-. | % 47
+  % Peters prints no natural before c'' (c sharp by the key)
+  c''4( a'8) a'-. g'-. f'-. | % 47
   % p. 133 system 3
   e'8^"Viola." e' e' e' a' a' | % 48
-  a'4 r8 f' d' g' | % 49
+  % Peters prints a' without its dot
+  a'4. f'8 d' g' | % 49
   a'4 r8 a_\p a a | % 50
   bes4.( a8 bes fis!) | % 51
   g4. b!8 b b | % 52
@@ -1726,7 +1730,8 @@ bassi = {
   f4 r8 g-. g-. g-. | % 55
   f4 r r\fermata | % 56
   bes,2_\p r4\fermata | % 57
-  a,2\fermata r4 | % 58
+  % Peters prints the half without its dot
+  a,2.\fermata | % 58
   d4_\p r r | % 59
   d4 r r | % 60
   d4 r r | % 61

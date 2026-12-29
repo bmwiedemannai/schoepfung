@@ -129,7 +129,8 @@ flauti = {
   e''8.^\p( fis''16 e''8) \appoggiatura { a''16 b''16 } cis'''4( b''32 a'' gis'' fis'') | % 41
   e''8.( fis''16 e''8) \appoggiatura { b''16 cis'''16 } d'''4( cis'''8) | % 42
   b''8.( cis'''16 d'''8) a''8.( b''16 gis''8) | % 43
-  a''8.( e''16) cis'''8-. a''4 r8 | % 44
+  % Peters prints the last a'' as a quarter
+  a''8.( e''16) cis'''8-. a'' r r | % 44
   R2. | % 45
   R2. | % 46
   % p. 130 system 1

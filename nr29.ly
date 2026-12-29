@@ -767,7 +767,8 @@ bassi = {
   % p. 174 system 1
   e2.\fermata_\f | % 1
   e8_\p^"pizz." r dis r b, r | % 2
-  cis8 r d cis gis, r | % 3
+  % Peters prints the first cis as an eighth
+  cis4 r8 d cis gis, | % 3
   a,8 r gis, r gis r | % 4
   fis8 b, e r gis r | % 5
   a8 r gis r fis e | % 6

@@ -979,8 +979,10 @@ oboi = {
   <es'' as''~>2_\ff | % 155
   <f'' as''>2 | % 156
   <c'' as''>4 <bes' g''> | % 157
-  <e'' as''>2~ | % 158
-  <e'' as''~>2 | % 159
+  % Peters prints no flat before e'' (bars 158-159)
+  <es'' as''>2~ | % 158
+  % Peters: e'' without a flat, tied from bar 158
+  <es'' as''~>2 | % 159
   % p. 191 system 1
   <f'' as''~>2 | % 160
   <c'' as''>4( <bes' g''>) | % 161
@@ -3231,14 +3233,16 @@ violinoPrimo = {
   des''4( c''8) des''_\p | % 162
   es''4( as') | % 163
   f''4.( es''8) | % 164
-  e''4( des''8) e'' | % 165
+  % Peters prints no flat before e''
+  es''4( des''8) es'' | % 165
   c''8-. c''-. \appoggiatura es''16 des''8( c''16 bes') | % 166
   as'4( g'8) es''-. | % 167
   des''4( c''8) des'' | % 168
   % p. 191 system 2
   es''4( as') | % 169
   f''4.( es''8) | % 170
-  e''4( des''8) e'' | % 171
+  % Peters prints no flat before e''
+  es''4( des''8) es'' | % 171
   c''8-. c''-. \grace { es''16 } des''8( c''16 bes') | % 172
   as'4( g'8) es'' | % 173
   g'4.( as'8) | % 174

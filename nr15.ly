@@ -1007,7 +1007,8 @@ violinoPrimo = {
   d''2( cis''4) f'' | % 74
   e''2( d''8) a''( f'' cis'') | % 75
   d''8 r r cis''( d'') r r cis''( | % 76
-  d''8) r r4 a''\fz r | % 77
+  % Peters leaves out the second quarter rest
+  d''8) r r4 r a''\fz | % 77
   % p. 097 system 1
   b'2_\p( c'') | % 78
   a'4 r r f''8( d'') | % 79

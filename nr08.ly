@@ -238,12 +238,7 @@ clarinetti = {
   f''8.\fz( e''16 d''8) d''( e'' f'') | % 18
   \appoggiatura { e''16 f''16 } g''4\fz( e''8 c''4-.) r8 | % 19
   % p. 049 system 3
-  \twoVoices { R2.^"Cor." } { g4 r8 r4 r8 } | % 20
-  R2. | % 21
-  R2. | % 22
-  R2. | % 23
-  R2. | % 24
-  R2. | % 25
+  \absent 2.*6 | % 20-25
   % p. 050 system 1
   \absent 2.*5 | % 26-30
   % p. 050 system 2
@@ -416,7 +411,12 @@ corni = {
   \proof "regrouped" { \twoVoices { R2. } { g4 r8 r4 r8 } } | % 18
   \twoVoices { c''8( g' e'') c''4 r8 } { r4 r8 c'' g' e'16 c' } | % 19
   % p. 049 system 3
-  \absent 2.*6 | % 20-25
+  \twoVoices { R2.^"Cor." } { g4 r8 r4 r8 } | % 20
+  R2. | % 21
+  R2. | % 22
+  R2. | % 23
+  R2. | % 24
+  R2. | % 25
   % p. 050 system 1
   \absent 2.*5 | % 26-30
   % p. 050 system 2

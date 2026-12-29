@@ -34,7 +34,8 @@ gabriel = {
   \withVariant { c''4 r c''8 g' r16 g' c'' b' } { s2 r8 s c'' s } | % 3
   % p. 048 system 2
   \withVariant { c''8 c'' r d'' c'' bes'16 bes' r a' bes' g' } { c''4 s8 d''16 d'' s8 bes' r s } | % 4
-  \withVariant { e'8 e' r g'16 a' bes'8 c''16 r a'4 } { e'4 s8 g' g' c'' s4 } | % 5
+  % Peters prints bes without its dot (upper voice)
+  \withVariant { e'8 e' r g'16 a' bes'8. c''16 a'4 } { e'4 s8 g' g' c'' s4 } | % 5
   % p. 048 system 3
   \withVariant { r8 c'' a' bes' c'' c'' r c'' } { s2 c''4. s8 } | % 6
   \withVariant { es''8 c'' bes'16 a' g' f' bes'8 bes' r4 } { s4 a'8. s16 bes'4 s } | % 7
@@ -47,7 +48,7 @@ gabrielText = \lyricmode {
   brin4 -- ge8 die Er -- de Gras8. her16 -- | % 2
   "vor."2 Kräu8 -- "ter,"8. die16 Sa -- men | % 3
   ge8 -- "ben,"4 und8 Obst -- bäu16 -- me8 die16 Früch -- te | % 4
-  brin8 -- gen4 ih16 -- rer Art8 ge -- "mäss,"4 | % 5
+  brin8 -- gen4 ih16 -- rer Art8. ge16 -- "mäss,"4 | % 5
   \skip 8 die8 ih -- ren Sa -- men4 in8 | % 6
   sich8 selbst ha16 -- ben auf der Er8 -- "de,"4. | % 7
   und4. es8 ward "so."4. | % 8

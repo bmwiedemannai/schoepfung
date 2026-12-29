@@ -1295,7 +1295,8 @@ uriel = {
   r8 e' a' cis'' e''2~ | % 35
   % p. 120 system 1
   e''8 e' gis' b' e''2~ | % 36
-  e''8 a' cis'' e'' a''4 r8 cis'' | % 37
+  % Peters prints a'' without its dot
+  e''8 a' cis'' e'' a''4. cis''8 | % 37
   d''8 d'' cis'' b' a'4 gis' | % 38
   a'4 e''~ e''16[ cis'' a'' gis''] fis''[ e'' d'' cis''] | % 39
   % p. 121 system 1
