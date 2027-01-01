@@ -2243,7 +2243,7 @@ bassi = {
   \proof "regrouped" { \clef bass g2\trill f4 \clef tenor r8 b^"Vcello." } | % 22
   c'8 g c' a bes! d' g' g' | % 23
   g'8 c' f'4. bes8 es' es' | % 24
-  \proof "reread" { a8.( bes32 a) g8 es bes, bes, r e } | % 25
+  es'8.( f'32 es') d'8 bes f f r b | % 25
   % p. 162 system 2
   \clef tenor c'8 c' r fis g g r cis' \clef bass | % 26
   <d d'>4._"C.Basso." d8 e^"unis." d e fis | % 27
