@@ -445,7 +445,7 @@ corni = {
   \twoVoices { c''8^\p^"Cor."( g' e'') c''4 r8 } { r4 r8 \shared c'' g' e'16 c' } | % 66
   \twoVoices { R2. } { g4 r8 r4 r8 } | % 67
   \twoVoices { c''8( g' e'') c''4 r8 } { r4 r8 \shared c'' g' e'16 c' } | % 68
-  R2. | % 69
+  \twoVoices { R2. } { g4 r8 r4 r8 } | % 69
   R2. | % 70
   R2. | % 71
   % p. 052 system 3

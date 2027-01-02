@@ -295,9 +295,9 @@ flauti = {
   \twoVoices { \acciaccatura c''8 bes'8( a' bes' c'') \acciaccatura es''8 d''8( c'' d'' e''!) } { R1 } | % 12
   \twoVoices { f''8-. r g''-. r a'' r r8. f''16 } { a'8 r c'' r f'' r r8. f''16 } | % 13
   \twoVoices { g''8-. r a''-. r bes''4 r } { e''8 r f'' r e''4 r } | % 14
-  <f'' c'''>1_\f\laissezVibrer | % 15
+  <f'' c'''~>1_\f | % 15
   % p. 094 system 1
-  \twoVoices { c'''1\repeatTie~ } { e''4\fz f''2 f''4 } | % 16
+  \twoVoices { c'''1~ } { e''4\fz f''2 f''4 } | % 16
   \twoVoices { c'''1 } { e''8\fz( g'') f''2 f''4~ } | % 17
   \twoVoices { d'''4\fz c'''16( bes'' a'' g'') fis''8( g'' d'' f'') } { f''4 d''2 d''4 } | % 18
   \twoVoices { e''4 c''2^\p( bes'4) } { g'4 r r2 } | % 19

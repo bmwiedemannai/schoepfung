@@ -666,7 +666,7 @@ cembalo = {
   <b e' g'>1~ | % 3
   % p. 022 system 2
   <b e' g'>2 <b e' gis'>~ | % 4
-  \proof "reread" { <b e' g'>2 <a e' a'> } | % 5
+  <b e' gis'>2 <a e' a'> | % 5
   <a d' f'>2 r4 <gis b> | % 6
   R1 | % 7
   % p. 023 system 1

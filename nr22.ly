@@ -330,8 +330,8 @@ oboi = {
   R2. | % 80
   R2. | % 81
   \twoVoices { r4 r8 fis''_\f( a'' fis'') } { r4 r8 a''( fis'' d'') } | % 82
-  \twoVoices { e''2.( } { a'2.( } | % 83
-  \twoVoices { fis''4) r r } { a'4) s s } | % 84
+  \twoVoices { e''2.( } { a'2.~ } | % 83
+  \twoVoices { fis''4) r r } { a'4 s s } | % 84
   R2. | % 85
   R2. | % 86
   R2. | % 87
