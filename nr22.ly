@@ -1242,8 +1242,8 @@ viola = {
   d'4( fis g) | % 80
   a4 r g( | % 81
   fis4) r8 fis'-._\f fis'-. fis'-. | % 82
-  e'2.( | % 83
-  e'8)( d') fis' d'_\p d' d' | % 84
+  e'2.~ | % 83
+  e'8( d') fis' d'_\p d' d' | % 84
   e'4. cis'16( d' e' fis' g' e') | % 85
   cis'8( d') r fis'-. fis'-. fis'-. | % 86
   g'4. cis'16( d' e' fis' g' e') | % 87

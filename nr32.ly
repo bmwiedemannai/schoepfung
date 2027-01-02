@@ -729,10 +729,10 @@ oboi = {
   \proof "regrouped" { R2 } | % 175
   R2 | % 176
   R2 | % 177
-  \twoVoices { g''2_\pp } { es''2( } | % 178
-  \twoVoices { f''2 } { es''2) } | % 179
+  \twoVoices { g''2_\pp( } { es''2~ } | % 178
+  \twoVoices { f''2 } { es''2 } | % 179
   \twoVoices { as''2 } { d''2 } | % 180
-  \twoVoices { g''8 r r4 } { es''8 r r4 } | % 181
+  \twoVoices { g''8) r r4 } { es''8 r r4 } | % 181
   R2 | % 182
   R2 | % 183
   % p. 221 system 2
